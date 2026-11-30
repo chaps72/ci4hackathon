@@ -2278,5 +2278,32 @@
     "agency": "Associated Press"
    }
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "summary": "\ud83d\udfe1 2 moderate \u00b7 \ud83d\udcf0 1 press\n\n**Bottom line:** NIH's grant terminations continue to directly threaten university-held awards, while routine funding notices are informational.\n\n\ud83d\udd34 **Ongoing: NIH grant terminations** \u2014 NIH Director Bhattacharya publicly defended canceling federal grants for transgender-health and LGBTQ+ youth research, signaling continued cancellation risk for affected university awards and the need to assess exposure [The Pink Times](https://thepinktimes.com/article/nih-chief-defends-cuts-to-studies-on-trans-health-and-lgbtq-youth).\n\nRoutine: NIH issued a Guide notice (NOT-HG-27-001) on NHGRI's participation in the Lasker Clinical Research Scholar's Program (PAR-27-076) [NIH](https://grants.nih.gov/grants/guide/notice-files/NOT-HG-27-001.html).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** NIH chief defends cuts to trans health and LGBTQ+ research \u2014 The Pink Times, 2026-11-29\n  https://thepinktimes.com/article/nih-chief-defends-cuts-to-studies-on-trans-health-and-lgbtq-youth\n\n\ud83d\udcc8 Trend watch\nToday's defense of cuts to trans/LGBTQ+ health research extends NIH's pattern of rolling back diversity- and identity-related research protections, following the four NIMH/autism data-sharing rescissions (Nov 17) and the Supreme Court's refusal to revive DEI grant cuts (Nov 16)\u2014the latest in a steady stream over the past two weeks.\n\n\ud83c\udfdb\ufe0f Government affairs\nNIH Director Jay Bhattacharya publicly defended the administration's ongoing termination of federal research grants tied to transgender-health and LGBTQ+ youth studies, characterizing the cuts as redirecting funds away from work he deemed wasteful. The remaining items are routine NIH Guide notices with little government-affairs signal.",
+  "items": [
+   {
+    "title": "Notice of NHGRI Participation in PAR-27-076 &quot;Lasker Clinical Research Scholar&#039;s Program (Si2/R00 Clinical Trial Optional)&quot;",
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-HG-27-001.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of NHGRI Participation in PAR-27-076 \"Lasker Clinical Research Scholar's Program (Si2/R00 Clinical Trial Optional)\"",
+    "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-HG-27-001.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   }
+  ],
+  "press": [
+   {
+    "title": "NIH chief defends cuts to trans health and LGBTQ+ research",
+    "url": "https://thepinktimes.com/article/nih-chief-defends-cuts-to-studies-on-trans-health-and-lgbtq-youth",
+    "level": "CRITICAL",
+    "agency": "The Pink Times"
+   }
+  ]
  }
 ]
