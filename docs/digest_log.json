@@ -2305,5 +2305,31 @@
     "agency": "The Pink Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "summary": "\ud83d\udcf0 3 press\n\nBottom line: Courts have forced restoration of roughly $1 billion in terminated grants, but a new OMB rule subjecting federal research funding to ideological review takes effect Dec. 11.\n\n- \ud83d\udd34 **Ongoing:** **OMB ideological-review rule** \u2014 a rule effective Dec. 11 would restrict federal funding for research deemed \"woke\" or \"anti-American,\" exposing NIH/NSF awards to viewpoint-based review and new compliance risk [Naked Capitalism](https://www.nakedcapitalism.com/2026/11/nih-funding-is-closely-linked-to-pharmaceutical-innovation-exposing-the-ideological-nature-of-reforms.html).\n- \ud83d\udd34 **New:** **Thakur v. Trump** \u2014 the Ninth Circuit's preliminary injunction against mass NIH/NSF/NEH grant terminations stands after the Supreme Court declined review Nov. 16, keeping orders to restore ~$1 billion in grants in place and offering precedent for challenging viewpoint-based cancellations [Yahoo News](https://www.yahoo.com/news/politics/articles/uc-researchers-fought-president-donald-130000272.html), [MTSU Free Speech Center](https://firstamendment.mtsu.edu/article/thakur-v-trump-9th-circuit-2026/).",
+  "extra": "\ud83d\udcf0 From the research press\n- **New:** Thakur v. Trump (9th Circuit, 2026) \u2014 The Free Speech Center (MTSU), 2026-11-30\n  https://firstamendment.mtsu.edu/article/thakur-v-trump-9th-circuit-2026/\n- **Ongoing:** NIH Funding Is Closely Linked to Pharmaceutical Innovation; Exposing the Ideological Natur \u2014 Naked Capitalism, 2026-11-30\n  https://www.nakedcapitalism.com/2026/11/nih-funding-is-closely-linked-to-pharmaceutical-innovation-exposing-the-ideological-nature-of-reforms.html\n- **New:** UC researchers fought President Donald Trump and won. Here's what it means \u2014 Yahoo News (McClatchy/Sacramento Bee wire), 2026-12-01\n  https://www.yahoo.com/news/politics/articles/uc-researchers-fought-president-donald-130000272.html\n\n\ud83d\udcc8 Trend watch\nToday's three items on courts upholding researchers' wins against grant terminations extend a clear litigation pattern in the log\u2014at least 5 prior items over the past three weeks (NSF/SBE lawsuits Nov 9\u201317, Supreme Court rejecting Trump's grant-cut appeals Nov 16, and the Nov 18 motion to block terminations based on \"disfavored terms\").\n\n\ud83c\udfdb\ufe0f Government affairs\nA forthcoming OMB rule, set to take effect Dec. 11, would restrict federal funding for research deemed \"woke\" or \"anti-American,\" subjecting NIH and other science-agency grants to ideological review. Separately, in Thakur v. Trump the Ninth Circuit's preliminary injunction against mass NIH/NSF/NEH grant terminations remains in place after the Supreme Court declined on Nov. 16 to hear the administration's appeal, leaving orders to restore roughly $1 billion in grants intact.",
+  "items": [],
+  "press": [
+   {
+    "title": "Thakur v. Trump (9th Circuit, 2026)",
+    "url": "https://firstamendment.mtsu.edu/article/thakur-v-trump-9th-circuit-2026/",
+    "level": "CRITICAL",
+    "agency": "The Free Speech Center (MTSU)"
+   },
+   {
+    "title": "NIH Funding Is Closely Linked to Pharmaceutical Innovation; Exposing the Ideological Nature of \"Reforms\"",
+    "url": "https://www.nakedcapitalism.com/2026/11/nih-funding-is-closely-linked-to-pharmaceutical-innovation-exposing-the-ideological-nature-of-reforms.html",
+    "level": "CRITICAL",
+    "agency": "Naked Capitalism"
+   },
+   {
+    "title": "UC researchers fought President Donald Trump and won. Here's what it means",
+    "url": "https://www.yahoo.com/news/politics/articles/uc-researchers-fought-president-donald-130000272.html",
+    "level": "CRITICAL",
+    "agency": "Yahoo News (McClatchy/Sacramento Bee wire)"
+   }
+  ]
  }
 ]

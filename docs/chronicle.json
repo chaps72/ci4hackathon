@@ -213,9 +213,16 @@
     "source": "News",
     "title": "Researchers ask to block Trump administration from terminating grants based on 'disfavored terms'",
     "url": "https://www.courthousenews.com/researchers-ask-to-block-trump-administration-from-terminating-grants-based-on-disfavored-terms/"
+   },
+   {
+    "date": "2026-11-30",
+    "id": "news-f5cd4dbd067f",
+    "source": "News",
+    "title": "NIH Funding Is Closely Linked to Pharmaceutical Innovation; Exposing the Ideological Nature of \"Reforms\"",
+    "url": "https://www.nakedcapitalism.com/2026/11/nih-funding-is-closely-linked-to-pharmaceutical-innovation-exposing-the-ideological-nature-of-reforms.html"
    }
   ],
-  "summary": "The White House admitted in July 2026 to using federal keyword lists to cancel billions in research grants, targeting terms tied to climate change, DEI, and gender, prompting lawsuits arguing NIH violated applicants' First Amendment rights. The Supreme Court rejected Trump's appeal defending the diversity-related cuts on November 16, 2026, and researchers subsequently moved to block further terminations based on 'disfavored terms.' The keyword-driven approach remains legally contested even as the administration continues targeting billions in funds for DEI-related crackdowns.",
+  "summary": "Beginning in July 2026, reporting and a White House admission revealed that the administration used keyword and banned-word lists to cancel billions in research grants targeting climate change, DEI, and gender topics, prompting lawsuits in September and November 2026 arguing NIH violated applicants' First Amendment rights. In November 2026 the Supreme Court rejected the Trump appeal defending the diversity-related cuts, while researchers sought to block further terminations based on 'disfavored terms.' The saga underscores legal momentum against ideologically driven terminations even as the administration continued targeting billions more in funding.",
   "title": "Keyword-based research grant terminations"
  },
  "grant-witness-funding-tracker": {
@@ -1267,6 +1274,26 @@
   ],
   "summary": "Starting in July 2026, the White House unveiled a sweeping science funding overhaul aimed at reducing university research funding, steering money toward industry and AI, and giving political appointees more control, which drew bipartisan Senate opposition including stopgap legislation to block it. Researchers voiced concerns about politicization and 'chilling' effects, and NSF walked back some grant-policy changes tied to an OMB proposal in early November. By mid-November, the Senate advanced FY2027 proposals backing raises for science agencies and questioning Trump's policies, including a $48.99B draft for NIH, signaling legislative pushback against the overhaul.",
   "title": "White House science funding overhaul"
+ },
+ "thakur-v-trump-grant-termination-suit": {
+  "events": [
+   {
+    "date": "2026-11-30",
+    "id": "news-b5d3b200a2b4",
+    "source": "News",
+    "title": "Thakur v. Trump (9th Circuit, 2026)",
+    "url": "https://firstamendment.mtsu.edu/article/thakur-v-trump-9th-circuit-2026/"
+   },
+   {
+    "date": "2026-12-01",
+    "id": "news-8df2a8aabaa7",
+    "source": "News",
+    "title": "UC researchers fought President Donald Trump and won. Here's what it means",
+    "url": "https://www.yahoo.com/news/politics/articles/uc-researchers-fought-president-donald-130000272.html"
+   }
+  ],
+  "summary": "UC researchers brought a class action, Thakur v. Trump, challenging the mass termination of NIH/NSF grants, which reached the 9th Circuit in late November 2026. On November 30, 2026, the researchers prevailed, a ruling covered the following day as a significant victory against the Trump administration's grant cuts.",
+  "title": "Thakur v. Trump class action over mass NIH/NSF grant terminations"
  },
  "trump-science-censorship-patterns": {
   "events": [
