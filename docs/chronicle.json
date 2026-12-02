@@ -332,6 +332,19 @@
   "summary": "On July 28, 2026, the U.S. Government issued a policy for stopping high-risk life sciences research. The policy currently stands as newly announced, and its implementation details and scope of application remain to be clarified. For the research office, this signals a need to review affected life sciences projects for compliance with the new federal requirements.",
   "title": "USG policy for stopping high-risk life sciences research"
  },
+ "ies-staff-cuts-research-statistics": {
+  "events": [
+   {
+    "date": "2026-12-02",
+    "id": "news-08d22c8d4d6d",
+    "source": "News",
+    "title": "GAO Finds 90% IES Staff Cuts at Education Department Put Federal Research and Statistics at Risk",
+    "url": "https://www.insidehighered.com/news/quick-takes/2026/12/02/layoffs-put-education-departments-research-arm-risk"
+   }
+  ],
+  "summary": "A December 2026 GAO report found that 90% staff cuts to the Education Department's Institute of Education Sciences (IES) put federal research and statistics at risk. This jeopardizes the integrity and continuity of federal education data and research infrastructure that universities rely on.",
+  "title": "Education Department IES staff cuts threatening federal research and statistics"
+ },
  "international-education-funding-cuts": {
   "events": [
    {
@@ -462,9 +475,16 @@
     "source": "News",
     "title": "FYI Science Policy This Week: Trump scraps leaked plan for NIH grants takeover",
     "url": "https://www.aip.org/newsletter/000001a0-d9fb-d5d2-a1f3-fbfff4930000"
+   },
+   {
+    "date": "2026-12-02",
+    "id": "news-af6af2030fee",
+    "source": "News",
+    "title": "Trump Plan to Hand Grant Making to Political Appointees Remains in Limbo",
+    "url": "https://www.chronicle.com/liveblog/heres-the-latest-news-on-trump-policies-in-higher-ed"
    }
   ],
-  "summary": "In September 2026, reports emerged that the Trump White House sought greater control over NIH funding through a commission of political appointees to review grants, prompting bipartisan pushback from members of Congress. By late September, the plan had stalled and was described as 'dead,' with reports that Trump scrapped the leaked proposal. For now, the effort to politicize NIH grant awards appears blocked, though the underlying push for increased control remains a point of contention.",
+  "summary": "A leaked White House plan to create a commission of political appointees to review NIH grants drew bipartisan pushback from Congress in September 2026, leading to reports that the plan was 'dead' and scrapped. However, as of December 2026 the proposal remains in limbo rather than fully abandoned, leaving open the possibility of renewed efforts to give the administration more control over NIH funding.",
   "title": "NIH plan to politicize grant awards"
  },
  "nih-grant-terminations": {
@@ -789,9 +809,16 @@
     "source": "News",
     "title": "CSU System Researchers Sue Trump Administration Over Grant Cancellations",
     "url": "https://www.insidehighered.com/news/quick-takes/2026/11/04/csu-researchers-sue-trump-over-grant-cancellations"
+   },
+   {
+    "date": "2026-12-02",
+    "id": "news-b079e1cbe2dd",
+    "source": "News",
+    "title": "UC Berkeley science grants still in limbo even as UC researchers notch wins against Trump administration",
+    "url": "https://www.berkeleyside.org/2026/12/02/uc-berkeley-national-science-foundation-grant-suspensions-trump"
    }
   ],
-  "summary": "Beginning in August 2026, NSF was reported to be on track for its lowest number of new grants in four decades, and by fiscal year's end it had left over $1 billion unspent, diverted $1.4 billion in congressionally mandated funds, and gutted its social sciences portfolio. The situation has drawn a congressional probe from the top Science Democrat and, as of November 4, a lawsuit by CSU System researchers over grant cancellations. For the office, this signals severe delays, withheld (and in some cases allegedly illegal) funding, and an existential threat to social sciences research dependent on NSF.",
+  "summary": "NSF is on track to issue its lowest number of new grants in four decades, ending fiscal 2026 with over $1 billion unspent and reportedly diverting $1.4 billion in congressionally mandated science funds, with social sciences research particularly devastated. Congressional Democrats have opened probes and researchers\u2014including the CSU system and UC Berkeley\u2014have sued over grant cancellations and delays, though funding for many awards remains in limbo. This signals severe, ongoing disruption to the federal research funding pipeline that directly threatens university grant timelines and social science programs.",
   "title": "NSF sharp decline in new research grants"
  },
  "nsf-leadership-turnover": {
@@ -1114,6 +1141,19 @@
   ],
   "summary": "As of October 20, 2026, a US government probe into postdoctoral researcher visas has emerged and is causing concern within the scientific community. The investigation is at an early, developing stage with details still unclear, but it warrants monitoring given its potential implications for postdoc recruitment, retention, and institutional compliance.",
   "title": "Federal investigation into postdoctoral researcher visas"
+ },
+ "research-security-foreign-interference-legislation": {
+  "events": [
+   {
+    "date": "2026-12-02",
+    "id": "news-94e0415cea4b",
+    "source": "News",
+    "title": "Chairman Babin Introduces Research Security Act of 2026 to Strengthen Protections Against Foreign Interference",
+    "url": "https://science.house.gov/2026/12/chairman-babin-introduces-research-security-act-of-2026-to-strengthen-protections-against-foreign-interference"
+   }
+  ],
+  "summary": "On December 2, 2026, Chairman Babin introduced the Research Security Act of 2026 aimed at strengthening protections against foreign interference in research. The legislation is at an early introduction stage, and its potential compliance implications for university research security programs bear watching.",
+  "title": "Research Security Act and legislation against foreign interference"
  },
  "science-funding-overhaul": {
   "events": [
