@@ -2363,5 +2363,38 @@
     "agency": "House Science, Space, and Technology Committee"
    }
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "summary": "\ud83d\udfe1 1 moderate \u00b7 \ud83d\udcf0 3 press\n\n**Bottom line:** FY27 appropriations drafts keep NIH's upfront-funding cap and indirect-cost protections intact, while the Supreme Court's refusal leaves grant-termination rulings standing\u2014monitor cash-flow and compliance impacts on multiyear awards.\n\n- \ud83d\udfe0 **Ongoing:** **Grant-cancellation case** \u2014 Supreme Court declined the Thakur-related grant-termination case, leaving the lower-court outcome in place; draft FY27 bill sets NIH at $47.49B (+$274M) and retains language blocking indirect-cost rate changes. [APLU](https://aplu.org/news-and-media/blog/2026/12/02/washington-update-195)\n- \ud83d\udfe0 **New:** **NIH upfront-funding cap** \u2014 Senate FY27 draft would hold NIH's cap on upfront multiyear commitments at 2025 levels and continue monthly termination briefings, constraining award cash flow. [R&D World](https://rdworldonline.com/senate-nih-upfront-funding-cap-fiscal-2027)\n- **New:** **Multi-year funding data** \u2014 NIH released FY2020-2026 multiyear funding shares and a new RePORTER filter under its Gold Standard Science plan for grant offices. [CASRAI](https://casrai.org/news/nih-multi-year-funding-expanded-reporting-gold-standard-science-2026)\n\nRoutine: a new RCF\u2013NIH R01 partnership opportunity (PA-28-023) is open. [Grants.gov](https://www.grants.gov/search-results-detail/360639)",
+  "extra": "\u23f0 Deadlines & comment opportunities\n- [Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Pa](https://www.grants.gov/search-results-detail/360639) \u2014 \u23f0 due 2030-03-05\n\n\ud83d\udcf0 From the research press\n- **New:** Senate spending draft would keep NIH's cap on upfront grant funding \u2014 R&D World, 2026-12-02\n  https://rdworldonline.com/senate-nih-upfront-funding-cap-fiscal-2027\n- **Ongoing:** Washington Update (Supreme Court declines grant-cancellation case; FY27 NIH funding and in \u2014 Association of Public and Land-grant Universities (APLU), 2026-12-02\n  https://aplu.org/news-and-media/blog/2026/12/02/washington-update-195\n- **New:** NIH Releases FY2020-2026 Multi-Year Grant Data and RePORTER Filter Under Gold Standard Sci \u2014 CASRAI, 2026-12-02\n  https://casrai.org/news/nih-multi-year-funding-expanded-reporting-gold-standard-science-2026\n\n\ud83d\udcc8 Trend watch\nToday's Senate draft keeping NIH's upfront-funding cap and the Supreme Court declining the grant-cancellation case continue the running thread of FY27 appropriations/indirect-cost action and litigation over grant cuts\u2014at least the 4th SCOTUS/court item on terminated or DEI-related grants in roughly three weeks (Nov 16\u2013Dec 2).\n\n\ud83c\udfdb\ufe0f Government affairs\nA Senate Appropriations Committee draft FY27 bill would set NIH funding at $47.49 billion ($274 million above FY26), cap NIH's upfront commitments for multiyear awards at 2025 levels, retain language blocking changes to indirect-cost rates, and continue requiring monthly briefings on grant terminations. Separately, the Supreme Court declined to hear a case on federal research grant cancellations, leaving a lower-court outcome in place, while NIH released FY2020-2026 multiyear funding data and a new RePORTER filter under its Gold Standard Science plan.",
+  "items": [
+   {
+    "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)",
+    "url": "https://www.grants.gov/search-results-detail/360639",
+    "level": "MODERATE",
+    "agency": "Unknown"
+   }
+  ],
+  "press": [
+   {
+    "title": "Senate spending draft would keep NIH's cap on upfront grant funding",
+    "url": "https://rdworldonline.com/senate-nih-upfront-funding-cap-fiscal-2027",
+    "level": "HIGH",
+    "agency": "R&D World"
+   },
+   {
+    "title": "Washington Update (Supreme Court declines grant-cancellation case; FY27 NIH funding and indirect-cost language)",
+    "url": "https://aplu.org/news-and-media/blog/2026/12/02/washington-update-195",
+    "level": "HIGH",
+    "agency": "Association of Public and Land-grant Universities (APLU)"
+   },
+   {
+    "title": "NIH Releases FY2020-2026 Multi-Year Grant Data and RePORTER Filter Under Gold Standard Science Plan",
+    "url": "https://casrai.org/news/nih-multi-year-funding-expanded-reporting-gold-standard-science-2026",
+    "level": "MODERATE",
+    "agency": "CASRAI"
+   }
+  ]
  }
 ]

@@ -711,6 +711,26 @@
   "summary": "A U.S. government policy governing the use of Super Intelligence was issued on October 23, 2026, in connection with NIH. The policy is newly established, and its emergence suggests that research offices should anticipate new compliance expectations around the use of such technology in federally funded work.",
   "title": "NIH policy for the use of Super Intelligence"
  },
+ "nih-upfront-funding-cap": {
+  "events": [
+   {
+    "date": "2026-12-02",
+    "id": "news-8d79fbe943cf",
+    "source": "News",
+    "title": "Senate spending draft would keep NIH's cap on upfront grant funding",
+    "url": "https://rdworldonline.com/senate-nih-upfront-funding-cap-fiscal-2027"
+   },
+   {
+    "date": "2026-12-02",
+    "id": "news-df1d9face5d0",
+    "source": "News",
+    "title": "NIH Releases FY2020-2026 Multi-Year Grant Data and RePORTER Filter Under Gold Standard Science Plan",
+    "url": "https://casrai.org/news/nih-multi-year-funding-expanded-reporting-gold-standard-science-2026"
+   }
+  ],
+  "summary": "A Senate spending draft released on December 2, 2026 would preserve NIH's existing cap on upfront multiyear grant funding, and on the same day NIH released FY2020-2026 multi-year grant data and a RePORTER filter under its Gold Standard Science Plan. The cap appears likely to continue, and the newly released data and filtering tools give the research office additional means to track multi-year award structures. Investigators should plan for continued limits on how much multiyear funding is disbursed upfront.",
+  "title": "NIH cap on upfront multiyear grant funding"
+ },
  "nih-womens-health-initiative": {
   "events": [
    {
@@ -1330,9 +1350,16 @@
     "source": "News",
     "title": "UC researchers fought President Donald Trump and won. Here's what it means",
     "url": "https://www.yahoo.com/news/politics/articles/uc-researchers-fought-president-donald-130000272.html"
+   },
+   {
+    "date": "2026-12-02",
+    "id": "news-64ba19af1de1",
+    "source": "News",
+    "title": "Washington Update (Supreme Court declines grant-cancellation case; FY27 NIH funding and indirect-cost language)",
+    "url": "https://aplu.org/news-and-media/blog/2026/12/02/washington-update-195"
    }
   ],
-  "summary": "UC researchers brought a class action, Thakur v. Trump, challenging the mass termination of NIH/NSF grants, which reached the 9th Circuit in late November 2026. On November 30, 2026, the researchers prevailed, a ruling covered the following day as a significant victory against the Trump administration's grant cuts.",
+  "summary": "After a 9th Circuit ruling in Thakur v. Trump (November 30, 2026) and reporting on December 1 that UC researchers prevailed against the Trump administration over mass NIH/NSF grant terminations, the Supreme Court declined to hear the grant-cancellation case per the December 2 Washington Update. The challenge to the terminations has now effectively resolved in the researchers' favor, with no further Supreme Court review. The same update signals ongoing attention to FY27 NIH funding and indirect-cost language that the office should continue to monitor.",
   "title": "Thakur v. Trump class action over mass NIH/NSF grant terminations"
  },
  "trump-science-censorship-patterns": {
