@@ -632,9 +632,16 @@
     "source": "STAT News",
     "title": "STAT+: NIH plans to block international researchers on visas from accessing key funding avenue",
     "url": "https://www.statnews.com/2026/08/07/nih-k99-pathways-independence-awards-scientists-on-visas-barred/?utm_campaign=rss"
+   },
+   {
+    "date": "2026-12-04",
+    "id": "news-98ec3e4faf72",
+    "source": "News",
+    "title": "Research Groups Urge NSF to Refine International Collaboration Restrictions",
+    "url": "https://www.aip.org/fyi/research-groups-urge-nsf-to-refine-international-collaboration-restrictions"
    }
   ],
-  "summary": "On August 7, 2026, reporting revealed that NIH plans to block international researchers on visas from accessing a key funding avenue. As this is a newly announced plan, its full scope and implementation remain unclear, but it threatens to restrict funding access for visa-holding researchers at the university.",
+  "summary": "In August 2026, NIH signaled plans to block international researchers on visas from accessing a key funding avenue, and by December research groups were urging NSF to refine its international collaboration restrictions. The situation reflects an ongoing tightening of funding access for international researchers, with the academic community pushing back for clearer, more targeted rules.",
   "title": "NIH block on international researchers accessing funding"
  },
  "nih-peer-review-modifications": {
@@ -670,6 +677,26 @@
   ],
   "summary": "NIH has continued implementing modifications to its peer review practices through fall 2026, with the latest Trump administration proposal to change the research grant system drawing criticism from scientists in October. As of mid-October, NIH is reportedly considering hiding peer review scores, a change that has sparked concern among researchers. This signals ongoing uncertainty in how grant applications will be evaluated, which could affect how the office advises faculty on proposal strategy and expectations.",
   "title": "NIH modifications to peer review practices"
+ },
+ "nih-preprint-mandate": {
+  "events": [
+   {
+    "date": "2026-12-04",
+    "id": "insidehighered-https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings",
+    "source": "Inside Higher Ed",
+    "title": "NIH Plans to Require Grantees to Publish Preprints of Findings",
+    "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings"
+   },
+   {
+    "date": "2026-12-04",
+    "id": "statnews-https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
+    "source": "STAT News",
+    "title": "New NIH proposal would get research in public much earlier",
+    "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss"
+   }
+  ],
+  "summary": "On December 4, 2026, NIH proposed requiring its grantees to publish preprints of their findings, aiming to make research publicly available much earlier. The proposal is newly announced and its implementation details and impact on researchers remain to be seen.",
+  "title": "NIH mandate for grantees to publish preprints"
  },
  "nih-sbir-sttr-foreign-risk": {
   "events": [
@@ -1144,9 +1171,16 @@
     "source": "News",
     "title": "Trump administration flags $900M in college research funds from 'countries of concern'",
     "url": "https://www.yahoo.com/news/politics/articles/trump-administration-flags-900m-college-190612582.html"
+   },
+   {
+    "date": "2026-12-02",
+    "id": "news-553310143c57",
+    "source": "News",
+    "title": "United States Departments of State and Education Urge Universities to Audit Foreign Ties Against U.S. Government Watchlists",
+    "url": "https://www.ropesgray.com/en/insights/alerts/2026/12/united-states-departments-of-state-and-education-urge-universities-to-audit-foreign-ties"
    }
   ],
-  "summary": "Beginning in August 2026, the Pentagon ordered 30 U.S. universities to audit and report on their partnerships with foreign institutions of concern, particularly Chinese research and military-linked partners, giving them a two-week deadline. By late October, institutions had begun severing ties and the DOD declared the audit a success, though it hinted at additional audits and threats. In November, the administration escalated by flagging $900M in research funds tied to countries of concern and urging colleges to protect the research enterprise, signaling ongoing scrutiny rather than closure.",
+  "summary": "In August 2026, the Pentagon ordered 30 U.S. universities to audit their partnerships with foreign institutions of concern, particularly Chinese research and military-linked partners, giving them two weeks to report. By late September the DOD had directed universities to cut ties with the Chinese military, institutions began severing foreign research relationships, and the Pentagon declared the audit a success by late October while hinting at further audits. The effort has since broadened, with the Departments of Education and State urging universities to audit foreign ties against government watchlists and flagging $900M in research funds from 'countries of concern.'",
   "title": "Pentagon audit of universities' foreign institutional ties"
  },
  "postdoc-visa-investigation": {
@@ -1170,9 +1204,16 @@
     "source": "News",
     "title": "Chairman Babin Introduces Research Security Act of 2026 to Strengthen Protections Against Foreign Interference",
     "url": "https://science.house.gov/2026/12/chairman-babin-introduces-research-security-act-of-2026-to-strengthen-protections-against-foreign-interference"
+   },
+   {
+    "date": "2026-12-02",
+    "id": "news-8a65363961fc",
+    "source": "News",
+    "title": "Chairman Babin Introduces Research Security Act of 2026 to Strengthen Protections Against Foreign Interference",
+    "url": "https://republicans-science.house.gov/2026/12/chairman-babin-introduces-research-security-act-of-2026-to-strengthen-protections-against-foreign-interference"
    }
   ],
-  "summary": "On December 2, 2026, Chairman Babin introduced the Research Security Act of 2026 aimed at strengthening protections against foreign interference in research. The legislation is at an early introduction stage, and its potential compliance implications for university research security programs bear watching.",
+  "summary": "On December 2, 2026, Chairman Babin introduced the Research Security Act of 2026, intended to strengthen protections against foreign interference in research. The legislation is at an early introductory stage with no further developments reported.",
   "title": "Research Security Act and legislation against foreign interference"
  },
  "science-funding-overhaul": {

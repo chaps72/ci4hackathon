@@ -2396,5 +2396,122 @@
     "agency": "CASRAI"
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "summary": "\ud83d\udfe0 2 high \u00b7 \ud83d\udfe1 12 moderate \u00b7 \ud83d\udd35 1 info \u00b7 \ud83d\udcf0 3 press\n\nFederal research-security scrutiny is intensifying, and NIH is moving to mandate open-access preprints\u2014both carry near-term compliance and workflow implications.\n\n- \ud83d\udfe0 **Ongoing:** **Foreign-ties audit** \u2014 State and Education urge universities to audit financial ties against U.S. watchlists, signaling intensified Section 117 enforcement [Ropes & Gray](https://www.ropesgray.com/en/insights/alerts/2026/12/united-states-departments-of-state-and-education-urge-universities-to-audit-foreign-ties).\n- \ud83d\udfe0 **New:** **NIH preprints** \u2014 NIH plans to require all grantees to post findings on free preprint servers, affecting publication and compliance workflows [Inside Higher Ed](https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings).\n- **Ongoing:** **Research Security Act** \u2014 Chairman Babin introduced H.R. 11144 adding foreign-interference safeguards for federally funded research [House Science](https://republicans-science.house.gov/2026/12/chairman-babin-introduces-research-security-act-of-2026-to-strengthen-protections-against-foreign-interference).\n- **Ongoing:** **NSF collaboration limits** \u2014 Research groups urged NSF to narrow proposed international-partnership restrictions that could complicate compliance [AIP](https://www.aip.org/fyi/research-groups-urge-nsf-to-refine-international-collaboration-restrictions).\n\nRoutine: several NIH Guide notices (early expirations, new participations) posted 12/04\u2014check the [NIH Guide](https://grants.nih.gov/grants/guide) if affected.",
+  "extra": "\u23f0 Deadlines & comment opportunities\n- [Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG](https://www.grants.gov/search-results-detail/361522) \u2014 \u23f0 due 2029-11-07\n\n\ud83d\udcf0 From the research press\n- **Ongoing:** United States Departments of State and Education Urge Universities to Audit Foreign Ties A \u2014 Ropes & Gray, 2026-12-02\n  https://www.ropesgray.com/en/insights/alerts/2026/12/united-states-departments-of-state-and-education-urge-universities-to-audit-foreign-ties\n- **Ongoing:** Chairman Babin Introduces Research Security Act of 2026 to Strengthen Protections Against  \u2014 U.S. House Committee on Science, Space & Technology, 2026-12-02\n  https://republicans-science.house.gov/2026/12/chairman-babin-introduces-research-security-act-of-2026-to-strengthen-protections-against-foreign-interference\n- **Ongoing:** Research Groups Urge NSF to Refine International Collaboration Restrictions \u2014 AIP (FYI Science Policy News), 2026-12-04\n  https://www.aip.org/fyi/research-groups-urge-nsf-to-refine-international-collaboration-restrictions\n\n\ud83d\udcc8 Trend watch\nToday's research-security trio (Research Security Act of 2026, State/Education foreign-ties audit warnings, NSF international-collaboration restrictions) extends a clear escalation\u2014at least the 4th foreign-interference/research-security action in roughly three weeks (Nov 17 Education/State letter, Nov 17 $900M \"countries of concern\" flag, Nov 23 SBIR/STTR foreign-risk update, Dec 2 Babin bill).\n\n\ud83c\udfdb\ufe0f Government affairs\nOn the executive-branch side, NIH Director Jay Bhattacharya announced a proposed policy requiring all grant recipients to post findings on free preprint servers, while NSF's proposed restrictions on international research partnerships drew calls from university groups to narrow the policy. On the legislative front, House Science Committee Chairman Brian Babin introduced the Research Security Act of 2026 (H.R. 11144), and the State and Education Departments jointly urged universities to audit foreign financial ties against U.S. government watchlists.",
+  "items": [
+   {
+    "title": "NIH Plans to Require Grantees to Publish Preprints of Findings",
+    "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings",
+    "level": "HIGH",
+    "agency": "Inside Higher Ed"
+   },
+   {
+    "title": "New NIH proposal would get research in public much earlier",
+    "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
+    "level": "HIGH",
+    "agency": "STAT News"
+   },
+   {
+    "title": "Notice of Early Expiration of PAR-25-020 &quot;Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists&#039; Participation in NIDCDs Research (R25 Cli",
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-DC-27-011.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of Early Expiration of PAR-26-138 &quot;National Centers for Cryo-electron Tomography (cryoET) (R24 -Clinical Trial Not Allowed)&quot;",
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-003.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of NIMHD Participation in PA-25-168, &quot;Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grant (Parent T32)&quot;",
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MD-27-002.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of Participation of NIMH In PAR-25-059, &quot;Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical ",
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-005.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of Participation of NIMH In PAR-25-225,&quot;Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 C",
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-006.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
+    "url": "https://www.grants.gov/search-results-detail/361522",
+    "level": "MODERATE",
+    "agency": "Unknown"
+   },
+   {
+    "title": "Notice of Early Expiration of PAR-25-020 \"Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Tria",
+    "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-DC-27-011.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of Early Expiration of PAR-26-138 \"National Centers for Cryo-electron Tomography (cryoET) (R24 -Clinical Trial Not Allowed)\"",
+    "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-003.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of NIMHD Participation in PA-25-168, \"Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grant (Parent T32)\"",
+    "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-MD-27-002.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of Participation of NIMH In PAR-25-059, \"Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial",
+    "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-005.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of Participation of NIMH In PAR-25-225,\"Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 Clinic",
+    "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-006.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of Early Expiration of RFA-NS-24-031 \"BRAIN Initiative: Preclinical Proof of Concept for Novel Recording and Modulation Technologies in the Human CNS (R18 - Clinical Trial Not Allowed)\"",
+    "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-004.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of Early Expiration of RFA-NS-24-031 &quot;BRAIN Initiative: Preclinical Proof of Concept for Novel Recording and Modulation Technologies in the Human CNS (R18 - Clinical Trial Not Allowed)&quo",
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-004.html",
+    "level": "INFO",
+    "agency": "National Institutes of Health"
+   }
+  ],
+  "press": [
+   {
+    "title": "United States Departments of State and Education Urge Universities to Audit Foreign Ties Against U.S. Government Watchlists",
+    "url": "https://www.ropesgray.com/en/insights/alerts/2026/12/united-states-departments-of-state-and-education-urge-universities-to-audit-foreign-ties",
+    "level": "HIGH",
+    "agency": "Ropes & Gray"
+   },
+   {
+    "title": "Chairman Babin Introduces Research Security Act of 2026 to Strengthen Protections Against Foreign Interference",
+    "url": "https://republicans-science.house.gov/2026/12/chairman-babin-introduces-research-security-act-of-2026-to-strengthen-protections-against-foreign-interference",
+    "level": "MODERATE",
+    "agency": "U.S. House Committee on Science, Space & Technology"
+   },
+   {
+    "title": "Research Groups Urge NSF to Refine International Collaboration Restrictions",
+    "url": "https://www.aip.org/fyi/research-groups-urge-nsf-to-refine-international-collaboration-restrictions",
+    "level": "MODERATE",
+    "agency": "AIP (FYI Science Policy News)"
+   }
+  ]
  }
 ]
