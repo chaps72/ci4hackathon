@@ -151,9 +151,23 @@
     "source": "News",
     "title": "U.S. Shutdown Fallout Continues as Agencies Reschedule Grant Panels",
     "url": "https://www.science.org/content/article/us-shutdown-fallout-continues-agencies-reschedule-grant-panels"
+   },
+   {
+    "date": "2026-12-08",
+    "id": "news-1e71d3ddf9e9",
+    "source": "News",
+    "title": "House Leaders Weigh Slim Stopgap as Senate Delays Vote Before 11 December Science Funding Deadline",
+    "url": "https://casrai.org/news/congress-december-11-funding-deadline-nih-nsf-stopgap-2026"
+   },
+   {
+    "date": "2026-12-07",
+    "id": "news-5c5bb5205547",
+    "source": "News",
+    "title": "Federal Research Funding Bills Stall Ahead of Stopgap Deadline",
+    "url": "https://legis1.com/news/federal-research-funding-bills-stall-ahead-of"
    }
   ],
-  "summary": "As of late September 2026, the fallout from a U.S. government shutdown continued to disrupt federal grantmaking, with agencies rescheduling grant review panels. This indicates delays in the grant review and award process that could affect researchers awaiting funding decisions.",
+  "summary": "A U.S. government shutdown that began disrupting federal grantmaking forced agencies to reschedule grant review panels as of late September 2026. As of early December, federal research funding bills have stalled and congressional leaders are weighing a slim stopgap measure ahead of an 11 December science funding deadline. This leaves ongoing uncertainty about the timing of grant panels and the continuity of federal research funding.",
   "title": "Government shutdown disruption to federal grantmaking"
  },
  "grant-termination-keywords": {
@@ -911,9 +925,16 @@
     "source": "News",
     "title": "Science Policy This Week: Nov 23, 2026",
     "url": "https://www.aip.org/fyi/the-week-of-november-23-2026"
+   },
+   {
+    "date": "2026-12-08",
+    "id": "news-ce2095646785",
+    "source": "News",
+    "title": "The NSF has never gone this long without a permanent leader \u2014 and there's no end in sight",
+    "url": "https://www.nature.com/articles/d41586-026-03970-8"
    }
   ],
-  "summary": "Through late 2026, the NSF faced ongoing leadership uncertainty, with questions about whether a long-awaited director would meaningfully change the agency's direction. In mid-November, the Senate Committee canceled its vote on the NSF director nominee, and Senator Cassidy rejected Trump's pick for failing to 'stand up for science,' leaving leadership in flux as turnover continued into December.",
+  "summary": "The NSF has faced prolonged leadership turnover, and in mid-November 2026 a Senate committee canceled its vote on Trump's NSF director nominee after Senator Cassidy rejected the pick for failing to 'stand up for science.' As of early December 2026, the agency has gone longer than ever without a permanent director, with no resolution in sight. The ongoing vacancy creates uncertainty about NSF's direction and priorities, even as questions remain about how much a confirmed director would change.",
   "title": "NSF leadership turnover"
  },
  "nsf-metascience-office": {
@@ -1429,6 +1450,19 @@
   ],
   "summary": "By November 2026, a report documented systematic 'patterns' in the Trump administration's censorship and conditioning of science funding, with observers noting censorship continued apace at NIH. On November 16, 2026, the Supreme Court declined Trump's bid to revive DEI research funding cuts. This suggests that despite judicial setbacks, the administration's broader censorship practices remained ongoing.",
   "title": "Analyses of Trump administration censorship and conditioning of science funding"
+ },
+ "trump-science-workforce-cuts-impact": {
+  "events": [
+   {
+    "date": "2026-12-08",
+    "id": "news-c0c5e128ca5a",
+    "source": "News",
+    "title": "Nine charts that reveal the impact of Trump's second term on science and chemistry",
+    "url": "https://www.chemistryworld.com/news/nine-charts-that-reveal-the-impact-of-trumps-second-term-on-science-and-chemistry/4024609.article"
+   }
+  ],
+  "summary": "As of December 2026, analysis has documented the cumulative effects of the Trump second term on the federal scientific workforce, with data visualizations highlighting changes affecting science and chemistry. This points to measurable disruption in federal science staffing that researchers may need to factor into funding and collaboration plans.",
+  "title": "Trump second-term impact on federal scientific workforce"
  },
  "us-science-brain-drain": {
   "events": [

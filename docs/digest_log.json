@@ -2527,5 +2527,50 @@
    }
   ],
   "press": []
+ },
+ {
+  "date": "2026-12-08",
+  "summary": "\ud83d\udd35 2 info \u00b7 \ud83d\udcf0 4 press\n\nBottom line: Federal R&D funding lapses December 11 absent a stopgap; prepare for possible award and payment disruptions.\n\n- \ud83d\udd34 **Ongoing: Stopgap Deadline** \u2014 House weighs a slimmer stopgap as the Senate delays, with NIH/NSF appropriations expiring Dec 11, threatening pending NIH awards and an OMB grant rule [CASRAI](https://casrai.org/news/congress-december-11-funding-deadline-nih-nsf-stopgap-2026).\n- \ud83d\udfe0 **Ongoing: FY27 Bills Stall** \u2014 Congress hasn't finished FY2027 appropriations, and the administration's request would cut NIH's program level 13% to ~$41.5 billion, signaling tighter budgets ahead [Legis1](https://legis1.com/news/federal-research-funding-bills-stall-ahead-of).\n- **New: Workforce Impact Data** \u2014 An analysis documents sharp STEM-PhD staffing declines at NSF, NIH, and EPA plus grant terminations, useful for planning [Chemistry World](https://www.chemistryworld.com/news/nine-charts-that-reveal-the-impact-of-trumps-second-term-on-science-and-chemistry/4024609.article).\n\nAlso routine: NSF's record ~20-month leadership vacancy [Nature](https://www.nature.com/articles/d41586-026-03970-8) and early expiration of NIAID P01 PAR-27-082 [NIH](https://grants.nih.gov/grants/guide/notice-files/NOT-AI-27-001.html).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** House Leaders Weigh Slim Stopgap as Senate Delays Vote Before 11 December Science Funding  \u2014 CASRAI, 2026-12-08\n  https://casrai.org/news/congress-december-11-funding-deadline-nih-nsf-stopgap-2026\n- **Ongoing:** Federal Research Funding Bills Stall Ahead of Stopgap Deadline \u2014 Legis1, 2026-12-07\n  https://legis1.com/news/federal-research-funding-bills-stall-ahead-of\n- **New:** Nine charts that reveal the impact of Trump's second term on science and chemistry \u2014 Chemistry World, 2026-12-08\n  https://www.chemistryworld.com/news/nine-charts-that-reveal-the-impact-of-trumps-second-term-on-science-and-chemistry/4024609.article\n- **Ongoing:** The NSF has never gone this long without a permanent leader \u2014 and there's no end in sight \u2014 Nature, 2026-12-08\n  https://www.nature.com/articles/d41586-026-03970-8\n\n\ud83d\udcc8 Trend watch\nToday's two NIH early-expiration notices for PAR-27-082 extend a pattern of funding opportunities being cut short \u2014 at least the 4th distinct PAR/RFA early-expiration notice in roughly a week (PAR-25-020, PAR-26-138, and RFA-NS-24-031 on Dec 4).\n\n\ud83c\udfdb\ufe0f Government affairs\nWith stopgap funding for NIH and NSF set to expire December 11, House Republicans weighed a slimmer continuing resolution on December 7 as the Senate postponed its vote, an outcome affecting pending NIH awards and an OMB grant rule, while fiscal 2027 appropriations remain unfinished and the administration's request would cut NIH's program level 13% to about $41.5 billion. Separately, the NSF has gone nearly 20 months without a permanent director and will install another temporary leader when acting director Brian Stone departs at the end of 2026.",
+  "items": [
+   {
+    "title": "Notice of Early Expiration of PAR-27-082, &quot;NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)&quot;",
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-AI-27-001.html",
+    "level": "INFO",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of Early Expiration of PAR-27-082, \"NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)\"",
+    "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-AI-27-001.html",
+    "level": "INFO",
+    "agency": "National Institutes of Health"
+   }
+  ],
+  "press": [
+   {
+    "title": "House Leaders Weigh Slim Stopgap as Senate Delays Vote Before 11 December Science Funding Deadline",
+    "url": "https://casrai.org/news/congress-december-11-funding-deadline-nih-nsf-stopgap-2026",
+    "level": "CRITICAL",
+    "agency": "CASRAI"
+   },
+   {
+    "title": "Federal Research Funding Bills Stall Ahead of Stopgap Deadline",
+    "url": "https://legis1.com/news/federal-research-funding-bills-stall-ahead-of",
+    "level": "HIGH",
+    "agency": "Legis1"
+   },
+   {
+    "title": "Nine charts that reveal the impact of Trump's second term on science and chemistry",
+    "url": "https://www.chemistryworld.com/news/nine-charts-that-reveal-the-impact-of-trumps-second-term-on-science-and-chemistry/4024609.article",
+    "level": "MODERATE",
+    "agency": "Chemistry World"
+   },
+   {
+    "title": "The NSF has never gone this long without a permanent leader \u2014 and there's no end in sight",
+    "url": "https://www.nature.com/articles/d41586-026-03970-8",
+    "level": "INFO",
+    "agency": "Nature"
+   }
+  ]
  }
 ]
