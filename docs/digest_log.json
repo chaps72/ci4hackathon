@@ -2572,5 +2572,26 @@
     "agency": "Nature"
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "summary": "\ud83d\udfe1 1 moderate \u00b7 \ud83d\udcf0 1 press\n\nBottom line: A House stopgap would keep federal research funding flowing past Dec. 11 and freeze OMB's grant-rule overhaul; NIH is separately floating a preprint mandate.\n\n- \ud83d\udd34 **Ongoing: House stopgap** \u2014 Dec. 8 bill text funds NIH, NSF, DOE and others through March 19, 2027 and extends the block on OMB's proposed grant-rule changes, averting near-term award disruption if enacted [CASRAI](https://casrai.org/news/house-stopgap-march-19-extends-omb-grant-rule-block-2026).\n\nIn other news: NIH Director Bhattacharya is proposing to mandate preprint posting for agency-funded work, a potential change worth watching for our investigators [STAT News](https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** House stopgap extends OMB grant-rule block \u2014 CASRAI, 2026-12-09\n  https://casrai.org/news/house-stopgap-march-19-extends-omb-grant-rule-block-2026\n\n\ud83d\udcc8 Trend watch\nToday's NIH preprint-mandate item is the 3rd coverage of the same NIH preprint-publishing proposal in under a week (following two Dec-4 pieces in Inside Higher Ed and STAT News), while the OMB grant-rule stopgap block extends the ongoing FY27 funding/grant-rule fight tracked since early December.\n\n\ud83c\udfdb\ufe0f Government affairs\nThe House Appropriations Committee released stopgap funding text on Dec. 8 running through March 19, 2027 that keeps NIH, NSF, DOE and other grantees funded past the Dec. 11 deadline while extending the block on OMB's proposed grant-rule overhaul affecting federal research awards. Separately, NIH Director Jay Bhattacharya is proposing to mandate that agency-funded researchers publish on preprint servers.",
+  "items": [
+   {
+    "title": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?",
+    "url": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss",
+    "level": "MODERATE",
+    "agency": "STAT News"
+   }
+  ],
+  "press": [
+   {
+    "title": "House stopgap extends OMB grant-rule block",
+    "url": "https://casrai.org/news/house-stopgap-march-19-extends-omb-grant-rule-block-2026",
+    "level": "CRITICAL",
+    "agency": "CASRAI"
+   }
+  ]
  }
 ]
