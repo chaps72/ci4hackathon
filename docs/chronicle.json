@@ -433,6 +433,19 @@
   "summary": "NIH issued a draft Biosafety Policy for Research Involving Biohazards and opened it for public comment on August 19, 2026, with the draft appearing again on September 14, 2026. The policy remains in the draft and comment-gathering stage rather than finalized. Our research office should review the draft and prepare feedback, as any finalized requirements could affect how biohazard research is conducted and overseen here.",
   "title": "NIH draft biosafety policy for biohazard research"
  },
+ "nih-defense-interagency-agreement": {
+  "events": [
+   {
+    "date": "2026-12-08",
+    "id": "news-010499dffffc",
+    "source": "News",
+    "title": "NIH moves to cancel controversial research agreement with Defense Department",
+    "url": "https://www.science.org/content/article/nih-moves-cancel-controversial-research-agreement-defense-department"
+   }
+  ],
+  "summary": "NIH has moved to cancel a controversial interagency research agreement with the Defense Department (Dec 8). The cancellation is underway, though the listed events do not specify the agreement's substance or the consequences for affected research.",
+  "title": "NIH cancellation of controversial Defense Department interagency research agreement"
+ },
  "nih-funding-renewal-delays": {
   "events": [
    {
@@ -1052,6 +1065,33 @@
   ],
   "summary": "A National Policy for Nucleic Acid Synthesis Screening was issued on November 13, 2026. The policy is now in place, establishing federal screening expectations relevant to institutions conducting nucleic acid synthesis work.",
   "title": "NIH policy for nucleic acid synthesis screening"
+ },
+ "omb-political-review-research-grants": {
+  "events": [
+   {
+    "date": "2026-12-07",
+    "id": "news-eb6acc2a9aa4",
+    "source": "News",
+    "title": "Proposed OMB rule would upend scientific research, experts say",
+    "url": "https://www.highereddive.com/news/proposed-omb-rule-would-upend-scientific-research-experts-say/876381/"
+   },
+   {
+    "date": "2026-12-08",
+    "id": "news-7e5bb94b7a5d",
+    "source": "News",
+    "title": "House's government funding bill would curb White House effort to control research grants",
+    "url": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/"
+   },
+   {
+    "date": "2026-12-09",
+    "id": "news-9dbcd5c98bb0",
+    "source": "News",
+    "title": "Proposed OMB rule could give political appointees power over research grants. Philly researchers are worried.",
+    "url": "https://www.inquirer.com/health/omb-research-grant-rule-trump-science-funding-pennsylvania-cuts-20261209.html"
+   }
+  ],
+  "summary": "A proposed OMB rule that would give political appointees authority over research grants\u2014potentially overriding scientific peer review\u2014has drawn warnings from experts that it could upend scientific research (Dec 7). In response, the House's government funding bill includes provisions to curb this White House effort (Dec 8), while researchers, including those in Philadelphia, have voiced concern about the rule's implications (Dec 9). The outcome remains unresolved, pending the clash between the proposed rule and congressional pushback, with significant stakes for how research funding decisions are made.",
+  "title": "OMB rule imposing political review over research grant peer review"
  },
  "pentagon-confucius-institutes-threat": {
   "events": [

@@ -2593,5 +2593,37 @@
     "agency": "CASRAI"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "summary": "\ud83d\udcf0 4 press\n\nA proposed OMB rule threatening to put political appointees over peer review is the dominant near-term risk; a House stopgap would temporarily block it.\n\n- \ud83d\udd34 **New: OMB funding block** \u2014 House stopgap released Tuesday would extend the ban on OMB's grant-control proposal through March 19, as the current ban expires Friday. [STAT News](https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/)\n- \ud83d\udd34 **New: OMB peer-review rule** \u2014 proposed rule would require a political appointee to approve every federal research grant, layering political judgment over scientific merit. [Higher Ed Dive](https://www.highereddive.com/news/proposed-omb-rule-would-upend-scientific-research-experts-say/876381/)\n- \ud83d\udd34 **New: OMB comment backlash** \u2014 rule would let appointees override peer review and terminate awards early; ~95% of nearly 500,000 comments opposed, including area universities. [Philadelphia Inquirer](https://www.inquirer.com/health/omb-research-grant-rule-trump-science-funding-pennsylvania-cuts-20261209.html)\n- \ud83d\udfe0 **New: NIH\u2013DoD agreement** \u2014 NIH moves to cancel the August pact that could have shifted billions from NIAID to Pentagon countermeasures research. [Science](https://www.science.org/content/article/nih-moves-cancel-controversial-research-agreement-defense-department)",
+  "extra": "\ud83d\udcf0 From the research press\n- **New:** Proposed OMB rule would upend scientific research, experts say \u2014 Higher Ed Dive, 2026-12-07\n  https://www.highereddive.com/news/proposed-omb-rule-would-upend-scientific-research-experts-say/876381/\n- **New:** House's government funding bill would curb White House effort to control research grants \u2014 STAT News, 2026-12-08\n  https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/\n- **New:** Proposed OMB rule could give political appointees power over research grants. Philly resea \u2014 The Philadelphia Inquirer, 2026-12-09\n  https://www.inquirer.com/health/omb-research-grant-rule-trump-science-funding-pennsylvania-cuts-20261209.html\n- **New:** NIH moves to cancel controversial research agreement with Defense Department \u2014 Science, 2026-12-08\n  https://www.science.org/content/article/nih-moves-cancel-controversial-research-agreement-defense-department\n\n\ud83d\udcc8 Trend watch\nToday's three OMB-rule items (Higher Ed Dive, Philadelphia Inquirer, STAT) extend a recurring theme of political appointees seizing control of grant-making\u2014at least the 4th such flag in two weeks (Chronicle 12/2, R&D World/APLU 12/2, CASRAI 12/9), now paired with Congress moving to block it.\n\n\ud83c\udfdb\ufe0f Government affairs\nA proposed OMB rule, which would require a politically appointed official to approve every federal research grant and allow appointees to override peer review and terminate awards, drew nearly half a million public comments (roughly 95% opposed), while a House stopgap funding bill released this week would extend the prior September-enacted block on the proposal through March 19. Separately, NIH is moving to cancel an August interagency agreement that critics warned could have redirected billions from NIAID to the Pentagon for medical countermeasures research.",
+  "items": [],
+  "press": [
+   {
+    "title": "Proposed OMB rule would upend scientific research, experts say",
+    "url": "https://www.highereddive.com/news/proposed-omb-rule-would-upend-scientific-research-experts-say/876381/",
+    "level": "CRITICAL",
+    "agency": "Higher Ed Dive"
+   },
+   {
+    "title": "House's government funding bill would curb White House effort to control research grants",
+    "url": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/",
+    "level": "CRITICAL",
+    "agency": "STAT News"
+   },
+   {
+    "title": "Proposed OMB rule could give political appointees power over research grants. Philly researchers are worried.",
+    "url": "https://www.inquirer.com/health/omb-research-grant-rule-trump-science-funding-pennsylvania-cuts-20261209.html",
+    "level": "CRITICAL",
+    "agency": "The Philadelphia Inquirer"
+   },
+   {
+    "title": "NIH moves to cancel controversial research agreement with Defense Department",
+    "url": "https://www.science.org/content/article/nih-moves-cancel-controversial-research-agreement-defense-department",
+    "level": "HIGH",
+    "agency": "Science"
+   }
+  ]
  }
 ]
