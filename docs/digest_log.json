@@ -2625,5 +2625,31 @@
     "agency": "Science"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "summary": "\ud83d\udcf0 3 press\n\n**Bottom line:** Political screening is delaying NIH renewals, federal science funding faces an imminent lapse, and a new NIH preprint mandate is coming\u2014each affecting current and pending awards.\n\n- \ud83d\udfe0 **Ongoing: NIH political screening** \u2014 New analyses found renewals with politically \"disfavoured\" terms roughly twice as likely to be delayed, signaling risk to continuation funding and compliance strategy [Nature](https://www.nature.com/articles/d41586-026-04062-3).\n- **Ongoing: Shutdown/funding lapse** \u2014 Federal science funding was set to run out under the Dec. 11 deadline, threatening grant disbursements and operations [AIP FYI](https://www.aip.org/fyi/the-week-of-december-7-2026).\n- **Ongoing: NIH preprint mandate** \u2014 NIH will issue a draft policy requiring all funded researchers to post preprints, which may conflict with some journals' submission rules [AIP FYI](https://www.aip.org/fyi/nih-plans-preprint-mandate-in-major-shift-for-public-access).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** Surge in delayed grant renewals at NIH linked to political screening \u2014 Nature, 2026-12-11\n  https://www.nature.com/articles/d41586-026-04062-3\n- **Ongoing:** Science Policy This Week: Dec. 7, 2026 \u2014 AIP FYI, 2026-12-08\n  https://www.aip.org/fyi/the-week-of-december-7-2026\n- **Ongoing:** NIH Plans Preprint Mandate in Major Shift for Public Access \u2014 AIP FYI, 2026-12-11\n  https://www.aip.org/fyi/nih-plans-preprint-mandate-in-major-shift-for-public-access\n\n\ud83d\udcc8 Trend watch\nToday's NIH preprint-mandate items extend a repeated public-access/data-sharing policy thread (4th preprint-mandate coverage item since Dec. 4) while the delayed-renewals/political-screening story aligns with recurring reporting on political control of grants (e.g., OMB rule and political-appointee grant-making coverage, 5+ items since Dec. 2).\n\n\ud83c\udfdb\ufe0f Government affairs\nFederal science funding was set to lapse under the December 11 deadline, while a new analysis linked delays in NIH noncompeting grant renewals to post-peer-review political screening of \"disfavoured\" terms. Separately, NIH Director Jay Bhattacharya announced the agency will issue a draft policy mandating that NIH-funded researchers share results via preprints.",
+  "items": [],
+  "press": [
+   {
+    "title": "Surge in delayed grant renewals at NIH linked to political screening",
+    "url": "https://www.nature.com/articles/d41586-026-04062-3",
+    "level": "HIGH",
+    "agency": "Nature"
+   },
+   {
+    "title": "Science Policy This Week: Dec. 7, 2026",
+    "url": "https://www.aip.org/fyi/the-week-of-december-7-2026",
+    "level": "MODERATE",
+    "agency": "AIP FYI"
+   },
+   {
+    "title": "NIH Plans Preprint Mandate in Major Shift for Public Access",
+    "url": "https://www.aip.org/fyi/nih-plans-preprint-mandate-in-major-shift-for-public-access",
+    "level": "MODERATE",
+    "agency": "AIP FYI"
+   }
+  ]
  }
 ]
