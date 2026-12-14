@@ -282,9 +282,16 @@
     "source": "News",
     "title": "University of Alaska reports $86.2M in frozen federal grants restored",
     "url": "https://alaskapublic.org/news/education/2026-11-10/university-of-alaska-reports-86-2m-in-frozen-federal-grants-restored"
+   },
+   {
+    "date": "2026-12-11",
+    "id": "news-a18b9ce00845",
+    "source": "News",
+    "title": "Survey: Many Research Faculty Faced Grant Disruptions",
+    "url": "https://www.insidehighered.com/news/faculty/research/2026/12/11/survey-many-research-faculty-faced-grant-disruptions"
    }
   ],
-  "summary": "Beginning in late September 2026, a former Harvard researcher's Grant Witness effort documented widespread federal research funding disruptions, with federal grant awards reported at a six-year low by early October and scientists described as continuing their work despite cuts. As of November 10, 2026, there are some signs of recovery, including the University of Alaska reporting $86.2M in frozen federal grants restored. The tracker offers a tool for monitoring funding volatility and potential restorations relevant to the university's own federal awards.",
+  "summary": "Launched by a former Harvard researcher, Grant Witness has tracked massive federal funding disruptions as federal research grant awards fell to a six-year low, with surveys confirming many research faculty faced disruptions. Some funds have been restored, including $86.2M in frozen grants at the University of Alaska. The tracker documents both the scale of damage and scattered recoveries, giving institutions an evidence base for the ongoing instability.",
   "title": "Grant Witness tracking of federal research funding disruptions"
  },
  "harvard-funding-legal-fight": {
@@ -634,9 +641,16 @@
     "source": "News",
     "title": "NIH chief defends cuts to trans health and LGBTQ+ research",
     "url": "https://thepinktimes.com/article/nih-chief-defends-cuts-to-studies-on-trans-health-and-lgbtq-youth"
+   },
+   {
+    "date": "2026-12-13",
+    "id": "news-003b330fe9ee",
+    "source": "News",
+    "title": "Worst of Times: Collins, ASH Leaders Say Grant Cuts, Politics Threaten Science",
+    "url": "https://www.ajmc.com/view/worst-of-times-collins-ash-leaders-say-grant-cuts-politics-threaten-science"
    }
   ],
-  "summary": "Beginning in mid-2026, NIH under Director Bhattacharya accelerated terminations of grants misaligned with Trump administration priorities\u2014especially health disparities, LGBTQ+/trans health, and research affecting Black communities\u2014disrupting roughly 1 in 30 clinical trials and over 74,000 participants while sharply lowering odds of winning new funding. On November 16, 2026, the Supreme Court rejected the administration's bid to appeal a decision restoring terminated grants, a major legal setback for the cuts, even as the NIH chief continued publicly defending them. The saga signals ongoing funding uncertainty and reputational damage\u2014particularly eroded trust among Black communities and threatened progress in areas like Alzheimer's and kidney disease\u2014despite the favorable court ruling.",
+  "summary": "Since mid-2026, NIH under Director Bhattacharya has terminated grants disfavored by the Trump administration\u2014especially health disparities, LGBTQ+/trans health, and research affecting Black communities\u2014disrupting roughly 1 in 30 clinical trials and drawing congressional scrutiny. On November 16, 2026, the Supreme Court rejected Trump's bid to overturn a decision restoring terminated grants, a significant legal setback for the administration. Nonetheless, leaders continue warning in December that grant cuts and politics threaten science and public trust.",
   "title": "NIH grant terminations under Trump priorities"
  },
  "nih-grants-per-pi-cap": {
@@ -748,9 +762,16 @@
     "source": "News",
     "title": "NIH Plans Preprint Mandate in Major Shift for Public Access",
     "url": "https://www.aip.org/fyi/nih-plans-preprint-mandate-in-major-shift-for-public-access"
+   },
+   {
+    "date": "2026-12-11",
+    "id": "news-c53e73863ef0",
+    "source": "News",
+    "title": "NIH Plans Preprint Mandate in Major Shift for Public Access",
+    "url": "https://aip.org/fyi/nih-plans-preprint-mandate-in-major-shift-for-public-access"
    }
   ],
-  "summary": "In early December 2026, NIH announced a proposal to require grantees to publish preprints of their findings, described as a major shift aimed at getting research into the public domain much earlier. The mandate represents a significant change to NIH public-access policy that grantees would need to prepare for, though it remains a proposal at this stage.",
+  "summary": "In early December 2026, NIH announced plans to require grantees to publish preprints of their findings, described as a major shift toward public access and getting research into the public domain much earlier. The proposal remains at the planning stage. If enacted, it would significantly change how NIH-funded researchers disseminate results.",
   "title": "NIH mandate for grantees to publish preprints"
  },
  "nih-sbir-sttr-foreign-risk": {
@@ -918,9 +939,16 @@
     "source": "News",
     "title": "UC Berkeley science grants still in limbo even as UC researchers notch wins against Trump administration",
     "url": "https://www.berkeleyside.org/2026/12/02/uc-berkeley-national-science-foundation-grant-suspensions-trump"
+   },
+   {
+    "date": "2026-12-11",
+    "id": "news-5ab15d613a32",
+    "source": "News",
+    "title": "Federal research spending at U.S. universities rose last year despite Trump. Surprised?",
+    "url": "https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised"
    }
   ],
-  "summary": "NSF is on track to issue its lowest number of new grants in four decades, ending fiscal 2026 with over $1 billion unspent and reportedly diverting $1.4 billion in congressionally mandated science funds, with social sciences research particularly devastated. Congressional Democrats have opened probes and researchers\u2014including the CSU system and UC Berkeley\u2014have sued over grant cancellations and delays, though funding for many awards remains in limbo. This signals severe, ongoing disruption to the federal research funding pipeline that directly threatens university grant timelines and social science programs.",
+  "summary": "NSF is on track to issue the fewest new grants in four decades, closing fiscal 2026 with over $1 billion unspent and diverting $1.4 billion in congressionally mandated science funds, with social sciences hit especially hard amid application delays. The cuts have drawn a Democratic congressional probe and lawsuits, including from CSU System researchers, even as some UC researchers notch legal wins and overall university research spending rose. The situation remains contested and legally unsettled, with many grants still in limbo.",
   "title": "NSF sharp decline in new research grants"
  },
  "nsf-leadership-turnover": {
@@ -1109,9 +1137,16 @@
     "source": "News",
     "title": "Proposed OMB rule could give political appointees power over research grants. Philly researchers are worried.",
     "url": "https://www.inquirer.com/health/omb-research-grant-rule-trump-science-funding-pennsylvania-cuts-20261209.html"
+   },
+   {
+    "date": "2026-12-12",
+    "id": "news-7930aeef7970",
+    "source": "News",
+    "title": "Trump signs funding law extending block on OMB grant-rule rewrite",
+    "url": "https://www.aip.org/fyi/stopgap-funding-bill-would-extend-block-on-grantmaking-rule"
    }
   ],
-  "summary": "A proposed OMB rule that would give political appointees authority over research grants\u2014potentially overriding scientific peer review\u2014has drawn warnings from experts that it could upend scientific research (Dec 7). In response, the House's government funding bill includes provisions to curb this White House effort (Dec 8), while researchers, including those in Philadelphia, have voiced concern about the rule's implications (Dec 9). The outcome remains unresolved, pending the clash between the proposed rule and congressional pushback, with significant stakes for how research funding decisions are made.",
+  "summary": "A proposed OMB rule would give political appointees power over research grant peer review, which experts warned could upend scientific research and alarmed university researchers. Congress responded through a House funding bill curbing the effort, and on December 12, 2026, Trump signed a funding law extending a block on the OMB grant-rule rewrite. For now, the rule is stalled, but the underlying push to politicize grant review remains a live concern.",
   "title": "OMB rule imposing political review over research grant peer review"
  },
  "pentagon-confucius-institutes-threat": {

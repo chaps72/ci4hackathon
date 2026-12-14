@@ -2651,5 +2651,43 @@
     "agency": "AIP FYI"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "summary": "\ud83d\udcf0 5 press\n\n**Bottom line:** The statutory block on OMB's grant-rule rewrite is extended and agencies are funded, but fewer new NIH/NSF awards and reported freezes signal continued funding pressure. Watch for NIH's coming preprint mandate.\n\n- \ud83d\udd34 **Ongoing: OMB grant-rule block** \u2014 Trump signed H.R.1520, extending the block on OMB's political-control grant rewrite through March 19, 2027, funding agencies at FY2026 levels and averting a shutdown. [AIP FYI](https://www.aip.org/fyi/stopgap-funding-bill-would-extend-block-on-grantmaking-rule)\n- **Ongoing: NIH preprint mandate** \u2014 NIH will soon issue a draft policy requiring grantees to post preprints before peer review, affecting faculty publication workflows. [AIP FYI](https://aip.org/fyi/nih-plans-preprint-mandate-in-major-shift-for-public-access)\n- **Ongoing: Grant disruption survey** \u2014 ~40% of R1 researchers reported a freeze or cancellation, quantifying exposure across our portfolio. [Inside Higher Ed](https://www.insidehighered.com/news/faculty/research/2026/12/11/survey-many-research-faculty-faced-grant-disruptions)\n\nInformational: FY2025 university R&D rose but new awards are slowing [Science](https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised); Collins/ASH warn NIH success rates near 13% [AJMC](https://www.ajmc.com/view/worst-of-times-collins-ash-leaders-say-grant-cuts-politics-threaten-science).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** Trump signs funding law extending block on OMB grant-rule rewrite \u2014 AIP FYI / Higher Ed Science, 2026-12-12\n  https://www.aip.org/fyi/stopgap-funding-bill-would-extend-block-on-grantmaking-rule\n- **Ongoing:** Survey: Many Research Faculty Faced Grant Disruptions \u2014 Inside Higher Ed, 2026-12-11\n  https://www.insidehighered.com/news/faculty/research/2026/12/11/survey-many-research-faculty-faced-grant-disruptions\n- **Ongoing:** NIH Plans Preprint Mandate in Major Shift for Public Access \u2014 AIP FYI, 2026-12-11\n  https://aip.org/fyi/nih-plans-preprint-mandate-in-major-shift-for-public-access\n- **Ongoing:** Federal research spending at U.S. universities rose last year despite Trump. Surprised? \u2014 Science, 2026-12-11\n  https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised\n\n\ud83d\udcc8 Trend watch\nToday's NIH preprint-mandate items (AIP FYI, 12-11) mark at least the 4th coverage of this proposal in a week (Inside Higher Ed 12-04, STAT 12-04, STAT 12-09), an escalating public-access policy push.\n\n\ud83c\udfdb\ufe0f Government affairs\nPresident Trump signed a continuing resolution (H.R. 1520) that funds agencies at FY2026 levels, averts a shutdown, and extends a statutory block on OMB's proposed grant-rule rewrite\u2014which would give political appointees more control over awards\u2014through March 19, 2027. On the executive-branch side, NIH Director Jay Bhattacharya announced plans for a draft policy mandating that NIH-funded researchers post preprints, while NSF has dropped some controversial grantmaking proposals but still faces calls to revise its research-security policies.",
+  "items": [],
+  "press": [
+   {
+    "title": "Trump signs funding law extending block on OMB grant-rule rewrite",
+    "url": "https://www.aip.org/fyi/stopgap-funding-bill-would-extend-block-on-grantmaking-rule",
+    "level": "CRITICAL",
+    "agency": "AIP FYI / Higher Ed Science"
+   },
+   {
+    "title": "Survey: Many Research Faculty Faced Grant Disruptions",
+    "url": "https://www.insidehighered.com/news/faculty/research/2026/12/11/survey-many-research-faculty-faced-grant-disruptions",
+    "level": "MODERATE",
+    "agency": "Inside Higher Ed"
+   },
+   {
+    "title": "NIH Plans Preprint Mandate in Major Shift for Public Access",
+    "url": "https://aip.org/fyi/nih-plans-preprint-mandate-in-major-shift-for-public-access",
+    "level": "MODERATE",
+    "agency": "AIP FYI"
+   },
+   {
+    "title": "Federal research spending at U.S. universities rose last year despite Trump. Surprised?",
+    "url": "https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised",
+    "level": "INFO",
+    "agency": "Science"
+   },
+   {
+    "title": "Worst of Times: Collins, ASH Leaders Say Grant Cuts, Politics Threaten Science",
+    "url": "https://www.ajmc.com/view/worst-of-times-collins-ash-leaders-say-grant-cuts-politics-threaten-science",
+    "level": "INFO",
+    "agency": "The American Journal of Managed Care"
+   }
+  ]
  }
 ]
