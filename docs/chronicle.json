@@ -1495,9 +1495,16 @@
     "source": "News",
     "title": "Science Policy This Week: Nov 16, 2026 (Senate science funding proposals)",
     "url": "https://www.aip.org/fyi/the-week-of-november-16-2026"
+   },
+   {
+    "date": "2026-12-12",
+    "id": "news-b68d43dbded9",
+    "source": "News",
+    "title": "US lawmakers block controversial White House science overhaul",
+    "url": "https://www.nature.com/articles/d41586-026-04068-x"
    }
   ],
-  "summary": "Starting in July 2026, the White House unveiled a sweeping science funding overhaul aimed at reducing university research funding, steering money toward industry and AI, and giving political appointees more control, which drew bipartisan Senate opposition including stopgap legislation to block it. Researchers voiced concerns about politicization and 'chilling' effects, and NSF walked back some grant-policy changes tied to an OMB proposal in early November. By mid-November, the Senate advanced FY2027 proposals backing raises for science agencies and questioning Trump's policies, including a $48.99B draft for NIH, signaling legislative pushback against the overhaul.",
+  "summary": "In July 2026 the White House unveiled an overhaul of US science funding that sought to reduce university research support, steer funds toward industry and AI, and give political appointees more control over grants. The plan drew bipartisan Senate opposition and an unsettling NSF implementation memo, though NSF later walked back some grant-policy changes and Senate appropriators backed raises for science agencies (including $48.99B for NIH in the FY2027 draft). By December 2026 lawmakers blocked the controversial overhaul, but the episode has already prompted researcher concerns, a reported exodus, and uncertainty over the long-term shift away from university-based research.",
   "title": "White House science funding overhaul"
  },
  "thakur-v-trump-grant-termination-suit": {
