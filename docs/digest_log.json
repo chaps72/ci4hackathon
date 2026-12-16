@@ -2703,5 +2703,31 @@
     "agency": "Nature"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "summary": "\ud83d\udcf0 3 press\n\n**Bottom line:** NSF is awarding fewer, smaller grants while actively terminating funded projects, raising real exposure for existing and pending awards.\n\n- \ud83d\udfe0 **New: USDA/NSF grant termination** \u2014 USDA killed a $1.4M Utah State coyote-behavior grant and NSF then canceled and suspended remaining funds, signaling mid-stream termination risk for projects deemed wasteful [World Today Journal](https://world-today-journal.com/usda-terminates-1-4m-coyote-grief-study-at-utah-state-university/).\n- \ud83d\udfe0 **Ongoing: NSF funding decline** \u2014 NSF's FY2026 data confirm fewer and smaller research awards, with ~$1B diverted to \"Grand Research Challenges\" and a new $33M quantum prize, tightening the pipeline for conventional proposals [AIP FYI](https://www.aip.org/fyi/the-week-of-december-14-2026).\n\nFor context: federal university research spending hit a record $67B in FY2025 (up 4.2%), though 37 schools saw declines of $10M+ [Time News](https://time.news/nsf-reports-record-67-billion-in-federal-university-research-spending/).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** NSF confirms funding drop amid new initiatives \u2014 AIP FYI, 2026-12-14\n  https://www.aip.org/fyi/the-week-of-december-14-2026\n- **New:** USDA Terminates $1.4M Coyote Grief Study at Utah State University \u2014 World Today Journal, 2026-12-16\n  https://world-today-journal.com/usda-terminates-1-4m-coyote-grief-study-at-utah-state-university/\n- **New:** NSF Reports Record $67 Billion in Federal University Research Spending \u2014 Time News (via Science), 2026-12-16\n  https://time.news/nsf-reports-record-67-billion-in-federal-university-research-spending/\n\n\ud83d\udcc8 Trend watch\nToday's NSF funding-drop and leadership-turmoil items extend an ongoing NSF-crisis thread\u2014the 4th+ NSF-disruption item in roughly a week (NSF leadership turnover Dec 9, Social Science Directorate closure lawsuit Dec 10, prolonged leadership vacancy Dec 8).\n\n\ud83c\udfdb\ufe0f Government affairs\nNSF's self-reported FY2026 data confirm it underspent its research budget, with roughly $1 billion diverted toward \"Grand Research Challenges\" including a $33 million quantum prize competition. At the executive-branch level, USDA Secretary Brooke Rollins terminated a $1.4 million Utah State University coyote-behavior grant as wasteful, prompting NSF to cancel the award and suspend remaining funding.",
+  "items": [],
+  "press": [
+   {
+    "title": "NSF confirms funding drop amid new initiatives",
+    "url": "https://www.aip.org/fyi/the-week-of-december-14-2026",
+    "level": "HIGH",
+    "agency": "AIP FYI"
+   },
+   {
+    "title": "USDA Terminates $1.4M Coyote Grief Study at Utah State University",
+    "url": "https://world-today-journal.com/usda-terminates-1-4m-coyote-grief-study-at-utah-state-university/",
+    "level": "HIGH",
+    "agency": "World Today Journal"
+   },
+   {
+    "title": "NSF Reports Record $67 Billion in Federal University Research Spending",
+    "url": "https://time.news/nsf-reports-record-67-billion-in-federal-university-research-spending/",
+    "level": "INFO",
+    "agency": "Time News (via Science)"
+   }
+  ]
  }
 ]

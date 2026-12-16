@@ -143,6 +143,19 @@
   "summary": "As of October 16, 2026, new details emerged regarding ongoing U.S. investigations of Chinese-American scientists over their China links. The scope and outcomes of these investigations remain unclear based on available information.",
   "title": "US investigations of Chinese-American scientists over China links"
  },
+ "federal-university-research-spending-trends": {
+  "events": [
+   {
+    "date": "2026-12-16",
+    "id": "news-41bd94a22101",
+    "source": "News",
+    "title": "NSF Reports Record $67 Billion in Federal University Research Spending",
+    "url": "https://time.news/nsf-reports-record-67-billion-in-federal-university-research-spending/"
+   }
+  ],
+  "summary": "On December 16, 2026, the NSF reported a record $67 billion in federal university research spending, consistent with earlier December reporting that such spending rose last year despite the Trump administration. This suggests that aggregate federal research funding to universities grew even amid specific agency-level cuts and disruptions.",
+  "title": "Federal university research spending trends"
+ },
  "government-shutdown-grantmaking-disruption": {
   "events": [
    {
@@ -946,9 +959,16 @@
     "source": "News",
     "title": "Federal research spending at U.S. universities rose last year despite Trump. Surprised?",
     "url": "https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised"
+   },
+   {
+    "date": "2026-12-14",
+    "id": "news-c61c31746280",
+    "source": "News",
+    "title": "NSF confirms funding drop amid new initiatives",
+    "url": "https://www.aip.org/fyi/the-week-of-december-14-2026"
    }
   ],
-  "summary": "NSF is on track to issue the fewest new grants in four decades, closing fiscal 2026 with over $1 billion unspent and diverting $1.4 billion in congressionally mandated science funds, with social sciences hit especially hard amid application delays. The cuts have drawn a Democratic congressional probe and lawsuits, including from CSU System researchers, even as some UC researchers notch legal wins and overall university research spending rose. The situation remains contested and legally unsettled, with many grants still in limbo.",
+  "summary": "Beginning in August 2026, reporting revealed the NSF was on track to issue its fewest new grants in four decades, and the agency ended fiscal 2026 with over $1 billion unspent\u2014including $1.4 billion in congressionally mandated science funds allegedly diverted\u2014while gutting social sciences research. The funding withholding, some of it characterized as illegal, has triggered a congressional probe by the top Science Democrat and lawsuits from CSU and UC researchers, with UC Berkeley grants still in limbo as of early December. Although NSF confirmed the funding drop amid new initiatives, the saga signals severe disruption and legal uncertainty for federally funded research, especially in the social sciences.",
   "title": "NSF sharp decline in new research grants"
  },
  "nsf-leadership-turnover": {
@@ -1593,6 +1613,19 @@
   ],
   "summary": "Reports in October 2026 profiled researchers choosing to leave the United States, citing Trump administration funding cuts and the politicization of science. The coverage points to an emerging brain drain, though the listed events reflect only these profiles rather than quantified departures or institutional responses.",
   "title": "US researchers leaving over funding cuts and politicization"
+ },
+ "usda-grant-terminations": {
+  "events": [
+   {
+    "date": "2026-12-16",
+    "id": "news-0978e717c68d",
+    "source": "News",
+    "title": "USDA Terminates $1.4M Coyote Grief Study at Utah State University",
+    "url": "https://world-today-journal.com/usda-terminates-1-4m-coyote-grief-study-at-utah-state-university/"
+   }
+  ],
+  "summary": "On December 16, 2026, the USDA terminated a $1.4 million coyote grief study at Utah State University. This is the only reported event in this storyline, indicating an isolated grant termination with no further developments documented.",
+  "title": "USDA research grant terminations"
  },
  "white-house-pocket-rescission": {
   "events": [
