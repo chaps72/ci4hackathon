@@ -2729,5 +2729,31 @@
     "agency": "Time News (via Science)"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "summary": "\ud83d\udcf0 3 press\n\n**Bottom line:** The political-review threat to federal grant peer review is paused\u2014not resolved\u2014through mid-March 2027, while NSF terminations continue to reach peer-approved projects. Watch the March deadline.\n\n- \ud83d\udd34 **Ongoing: OMB grant rule** \u2014 The Dec. 12 stopgap extended the block on an OMB rule granting political appointees final say over research grants to March 19, 2027, buying time but leaving our peer-review-funded portfolio exposed when the reprieve lapses [Higher Ed Dive](https://highereddive.com/news/congress-temporarily-blocks-omb-grant-rule-again/877294).\n- \ud83d\udfe0 **Ongoing: NSF terminations** \u2014 NSF cut funding for a peer-reviewed, animal-care-approved Utah State coyote study after USDA leadership called it wasteful, signaling that approved awards remain vulnerable to post-hoc political cancellation [Cache Valley Daily](https://www.cachevalleydaily.com/news/usda-national-science-foundation-terminate-funding-for-utah-state-coyote-study/article_71e8c981-6c2d-4f89-a24c-0996d7f207f4.html).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** Congress temporarily blocks OMB grant rule \u2014 again \u2014 Higher Ed Dive, 2026-12-14\n  https://highereddive.com/news/congress-temporarily-blocks-omb-grant-rule-again/877294\n- **Ongoing:** Scientists get a brief reprieve in new US funding bill \u2014 Chemical & Engineering News (ACS), 2026-12-14\n  https://cen.acs.org/policy/research-funding/federal-funding-omb-grants-tsca-fees/104/web/2026/12\n- **Ongoing:** USDA, National Science Foundation terminate funding for Utah State coyote study \u2014 Cache Valley Daily, 2026-12-15\n  https://www.cachevalleydaily.com/news/usda-national-science-foundation-terminate-funding-for-utah-state-coyote-study/article_71e8c981-6c2d-4f89-a24c-0996d7f207f4.html\n\n\ud83d\udcc8 Trend watch\nToday's congressional block on the OMB grant rule marks at least the 4th item on that measure in two weeks (Dec. 2, 9, 12 legislative actions/coverage), while the Utah State coyote-study termination adds to recurring NSF/USDA funding-cut reporting.\n\n\ud83c\udfdb\ufe0f Government affairs\nA stopgap spending bill signed Dec. 12 averted a shutdown, continued funding for science agencies, and extended the block on an OMB rule that would give political appointees final say over federal research grants, now running through March 19, 2027. Separately, the NSF terminated funding for a Utah State University study after USDA Secretary Brooke Rollins directed the department to end its involvement.",
+  "items": [],
+  "press": [
+   {
+    "title": "Congress temporarily blocks OMB grant rule \u2014 again",
+    "url": "https://highereddive.com/news/congress-temporarily-blocks-omb-grant-rule-again/877294",
+    "level": "CRITICAL",
+    "agency": "Higher Ed Dive"
+   },
+   {
+    "title": "Scientists get a brief reprieve in new US funding bill",
+    "url": "https://cen.acs.org/policy/research-funding/federal-funding-omb-grants-tsca-fees/104/web/2026/12",
+    "level": "CRITICAL",
+    "agency": "Chemical & Engineering News (ACS)"
+   },
+   {
+    "title": "USDA, National Science Foundation terminate funding for Utah State coyote study",
+    "url": "https://www.cachevalleydaily.com/news/usda-national-science-foundation-terminate-funding-for-utah-state-coyote-study/article_71e8c981-6c2d-4f89-a24c-0996d7f207f4.html",
+    "level": "HIGH",
+    "agency": "Cache Valley Daily"
+   }
+  ]
  }
 ]

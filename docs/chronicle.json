@@ -966,9 +966,16 @@
     "source": "News",
     "title": "NSF confirms funding drop amid new initiatives",
     "url": "https://www.aip.org/fyi/the-week-of-december-14-2026"
+   },
+   {
+    "date": "2026-12-15",
+    "id": "news-6f34d446e8c8",
+    "source": "News",
+    "title": "USDA, National Science Foundation terminate funding for Utah State coyote study",
+    "url": "https://www.cachevalleydaily.com/news/usda-national-science-foundation-terminate-funding-for-utah-state-coyote-study/article_71e8c981-6c2d-4f89-a24c-0996d7f207f4.html"
    }
   ],
-  "summary": "Beginning in August 2026, reporting revealed the NSF was on track to issue its fewest new grants in four decades, and the agency ended fiscal 2026 with over $1 billion unspent\u2014including $1.4 billion in congressionally mandated science funds allegedly diverted\u2014while gutting social sciences research. The funding withholding, some of it characterized as illegal, has triggered a congressional probe by the top Science Democrat and lawsuits from CSU and UC researchers, with UC Berkeley grants still in limbo as of early December. Although NSF confirmed the funding drop amid new initiatives, the saga signals severe disruption and legal uncertainty for federally funded research, especially in the social sciences.",
+  "summary": "NSF is on track to issue its lowest number of new grants in four decades, closing fiscal 2026 with over $1 billion unspent and diverting $1.4 billion in congressionally mandated science funds, with social sciences hit especially hard. The cuts have triggered lawsuits (including from CSU System researchers), a congressional probe by a top Science Democrat, and ongoing grant limbo for institutions like UC Berkeley, even as overall federal research spending at universities reportedly rose. As of mid-December, NSF confirmed the funding drop while touting new initiatives, and individual terminations continue, signaling sustained disruption and legal and political contestation over withheld research funding.",
   "title": "NSF sharp decline in new research grants"
  },
  "nsf-leadership-turnover": {
@@ -1164,9 +1171,23 @@
     "source": "News",
     "title": "Trump signs funding law extending block on OMB grant-rule rewrite",
     "url": "https://www.aip.org/fyi/stopgap-funding-bill-would-extend-block-on-grantmaking-rule"
+   },
+   {
+    "date": "2026-12-14",
+    "id": "news-a8cb6d50981d",
+    "source": "News",
+    "title": "Congress temporarily blocks OMB grant rule \u2014 again",
+    "url": "https://highereddive.com/news/congress-temporarily-blocks-omb-grant-rule-again/877294"
+   },
+   {
+    "date": "2026-12-14",
+    "id": "news-053c11f3ffe2",
+    "source": "News",
+    "title": "Scientists get a brief reprieve in new US funding bill",
+    "url": "https://cen.acs.org/policy/research-funding/federal-funding-omb-grants-tsca-fees/104/web/2026/12"
    }
   ],
-  "summary": "A proposed OMB rule would give political appointees power over research grant peer review, which experts warned could upend scientific research and alarmed university researchers. Congress responded through a House funding bill curbing the effort, and on December 12, 2026, Trump signed a funding law extending a block on the OMB grant-rule rewrite. For now, the rule is stalled, but the underlying push to politicize grant review remains a live concern.",
+  "summary": "A proposed OMB rule would give political appointees authority over research grant decisions traditionally governed by scientific peer review, prompting warnings from experts and researchers. Congress has twice intervened through funding legislation\u2014Trump signed a law on December 12 and Congress again blocked the rule rewrite on December 14\u2014to temporarily halt the effort. The reprieve is explicitly short-term, leaving the underlying threat to peer-review independence unresolved.",
   "title": "OMB rule imposing political review over research grant peer review"
  },
  "pentagon-confucius-institutes-threat": {
