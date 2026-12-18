@@ -2755,5 +2755,38 @@
     "agency": "Cache Valley Daily"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "summary": "\ud83d\udfe0 2 high \u00b7 \ud83d\udcf0 2 press\n\nThree ongoing federal shifts are tightening the funding environment: new NSF cost-recovery penalties, an NIH access block, and another politically driven grant termination.\n\n- \ud83d\udfe0 **Ongoing:** **NSF indirect-cost tiebreaker** \u2014 NSF's $40M DMREF solicitation now favors institutions with lower indirect-cost rates and warns of termination-for-convenience clauses, signaling pressure on our recovery in future competitions [R&D World](https://www.rdworldonline.com/nsfs-40-million-materials-competition-adds-indirect-cost-tiebreaker-and-termination-clause/).\n- \ud83d\udfe0 **Ongoing:** **NIH eRA access block** \u2014 NIH now bars connections to the eRA system from designated countries of concern, requiring us to review affected personnel's grant access [NIH](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html).\n- \ud83d\udfe0 **Ongoing:** **USDA/NSF coyote termination** \u2014 NSF cancelled Utah State's $1.4M coyote study after the Agriculture Secretary called it inhumane, underscoring the risk of politically driven cancellations of properly approved awards [WJLA](https://wjla.com/news/local/utah-state-university-coyote-agriculture-secretary-brooke-rollins-national-science-foundation-white-coat-waste-project-freedom-of-information-act).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** Federal funding for Utah State coyote study terminated after USDA request \u2014 WJLA/7News (ABC affiliate), 2026-12-15\n  https://wjla.com/news/local/utah-state-university-coyote-agriculture-secretary-brooke-rollins-national-science-foundation-white-coat-waste-project-freedom-of-information-act\n- **Ongoing:** NSF's $40 million competition adds indirect-cost tiebreaker and termination clause \u2014 R&D World, 2026-12-17\n  https://www.rdworldonline.com/nsfs-40-million-materials-competition-adds-indirect-cost-tiebreaker-and-termination-clause/\n\n\ud83d\udcc8 Trend watch\nToday's USDA coyote-study termination is the 2nd report of that cancellation in two days (log: 12/16) and pairs with NSF's new termination clause, continuing a recurring grant-termination theme alongside foreign-access research-security restrictions (NIH eRA, SBIR/STTR, Research Security Act) seen repeatedly since late October.\n\n\ud83c\udfdb\ufe0f Government affairs\nNSF terminated a $1.4 million Utah State University grant after Agriculture Secretary Brooke Rollins directed USDA to end its involvement and requested the cancellation. Separately, a new NSF materials-science solicitation (NSF 27-504) introduces a tiebreaker favoring institutions with lower indirect-cost rates and warns of possible termination-for-convenience clauses, while NIH's notice NOT-OD-27-020 bars eRA system access from designated countries of concern.",
+  "items": [
+   {
+    "title": "Users Are Not Permitted to Connect to the eRA System from Designated Countries of Concern",
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html",
+    "level": "HIGH",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Users Are Not Permitted to Connect to the eRA System from Designated Countries of Concern",
+    "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html",
+    "level": "HIGH",
+    "agency": "National Institutes of Health"
+   }
+  ],
+  "press": [
+   {
+    "title": "Federal funding for Utah State coyote study terminated after USDA request",
+    "url": "https://wjla.com/news/local/utah-state-university-coyote-agriculture-secretary-brooke-rollins-national-science-foundation-white-coat-waste-project-freedom-of-information-act",
+    "level": "HIGH",
+    "agency": "WJLA/7News (ABC affiliate)"
+   },
+   {
+    "title": "NSF's $40 million competition adds indirect-cost tiebreaker and termination clause",
+    "url": "https://www.rdworldonline.com/nsfs-40-million-materials-competition-adds-indirect-cost-tiebreaker-and-termination-clause/",
+    "level": "HIGH",
+    "agency": "R&D World"
+   }
+  ]
  }
 ]

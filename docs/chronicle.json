@@ -694,9 +694,16 @@
     "source": "News",
     "title": "Universities face uncertain indirect cost recovery landscape",
     "url": "https://www.cfodive.com/news/universities-face-uncertain-indirect-cost-recovery-landscape/873859/"
+   },
+   {
+    "date": "2026-12-17",
+    "id": "news-57160cdc29a4",
+    "source": "News",
+    "title": "NSF's $40 million competition adds indirect-cost tiebreaker and termination clause",
+    "url": "https://www.rdworldonline.com/nsfs-40-million-materials-competition-adds-indirect-cost-tiebreaker-and-termination-clause/"
    }
   ],
-  "summary": "As of November 5, 2026, universities face an uncertain landscape for indirect cost recovery amid a federal cap. The storyline is just emerging, but it signals potential reductions in reimbursement for facilities and administrative costs that could strain research budgets.",
+  "summary": "As of November 2026, universities faced an uncertain landscape for indirect cost recovery, and by December 17 the NSF's $40 million competition had introduced an indirect-cost tiebreaker along with a termination clause. This indicates that federal funders are increasingly embedding indirect-cost constraints into award terms, adding financial and administrative uncertainty for institutions.",
   "title": "Federal cap on university indirect cost recovery"
  },
  "nih-international-researcher-funding-block": {
@@ -714,9 +721,23 @@
     "source": "News",
     "title": "Research Groups Urge NSF to Refine International Collaboration Restrictions",
     "url": "https://www.aip.org/fyi/research-groups-urge-nsf-to-refine-international-collaboration-restrictions"
+   },
+   {
+    "date": "2026-12-18",
+    "id": "nih-NOT-OD-27-020",
+    "source": "NIH Guide",
+    "title": "Users Are Not Permitted to Connect to the eRA System from Designated Countries of Concern",
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html"
+   },
+   {
+    "date": "Fri, 18 De",
+    "id": "nihguide-http://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html",
+    "source": "NIH Guide",
+    "title": "Users Are Not Permitted to Connect to the eRA System from Designated Countries of Concern",
+    "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html"
    }
   ],
-  "summary": "In August 2026, NIH signaled plans to block international researchers on visas from accessing a key funding avenue, and by December research groups were urging NSF to refine its international collaboration restrictions. The situation reflects an ongoing tightening of funding access for international researchers, with the academic community pushing back for clearer, more targeted rules.",
+  "summary": "Beginning in August 2026, NIH planned to block international researchers on visas from accessing a key funding avenue, and by December research groups were urging NSF to refine international collaboration restrictions. By December 18, users were barred from connecting to the eRA system from designated countries of concern, reflecting tightening federal limits on international researchers' access to funding systems and collaborations.",
   "title": "NIH block on international researchers accessing funding"
  },
  "nih-peer-review-modifications": {
@@ -1643,9 +1664,16 @@
     "source": "News",
     "title": "USDA Terminates $1.4M Coyote Grief Study at Utah State University",
     "url": "https://world-today-journal.com/usda-terminates-1-4m-coyote-grief-study-at-utah-state-university/"
+   },
+   {
+    "date": "2026-12-15",
+    "id": "news-6bd6bbb67f20",
+    "source": "News",
+    "title": "Federal funding for Utah State coyote study terminated after USDA request",
+    "url": "https://wjla.com/news/local/utah-state-university-coyote-agriculture-secretary-brooke-rollins-national-science-foundation-white-coat-waste-project-freedom-of-information-act"
    }
   ],
-  "summary": "On December 16, 2026, the USDA terminated a $1.4 million coyote grief study at Utah State University. This is the only reported event in this storyline, indicating an isolated grant termination with no further developments documented.",
+  "summary": "In mid-December 2026, the USDA terminated a $1.4M coyote grief study at Utah State University following a USDA request. The grant has been ended, signaling that federal agencies are actively canceling awarded research funding at universities.",
   "title": "USDA research grant terminations"
  },
  "white-house-pocket-rescission": {
