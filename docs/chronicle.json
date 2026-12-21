@@ -143,6 +143,26 @@
   "summary": "As of October 16, 2026, new details emerged regarding ongoing U.S. investigations of Chinese-American scientists over their China links. The scope and outcomes of these investigations remain unclear based on available information.",
   "title": "US investigations of Chinese-American scientists over China links"
  },
+ "doe-clean-energy-grant-terminations": {
+  "events": [
+   {
+    "date": "2026-12-18",
+    "id": "news-bbddf3995d47",
+    "source": "News",
+    "title": "Judge orders feds to return $1.3B in clean energy grants for UC, California researchers",
+    "url": "https://www.berkeleyside.org/2026/12/18/trump-research-funding-grant-ruling-arches-energy"
+   },
+   {
+    "date": "2026-12-20",
+    "id": "news-586f18bb6612",
+    "source": "News",
+    "title": "Trump administration loses another round in court battle over cuts to UC research grants",
+    "url": "https://calmatters.org/education/higher-education/2026/12/uc-researchers-grant-lawsuit-ruling/"
+   }
+  ],
+  "summary": "A federal judge ordered the Trump administration to return $1.3 billion in terminated clean energy grants to UC and California researchers on December 18, 2026, and the administration lost another round in the court battle two days later. The case currently stands as a legal win for the universities, signaling that courts may require the restoration of unlawfully cut research funding.",
+  "title": "DOE clean energy grant terminations and legal challenge"
+ },
  "federal-university-research-spending-trends": {
   "events": [
    {
@@ -994,9 +1014,16 @@
     "source": "News",
     "title": "USDA, National Science Foundation terminate funding for Utah State coyote study",
     "url": "https://www.cachevalleydaily.com/news/usda-national-science-foundation-terminate-funding-for-utah-state-coyote-study/article_71e8c981-6c2d-4f89-a24c-0996d7f207f4.html"
+   },
+   {
+    "date": "2026-12-18",
+    "id": "news-82dbc7835f9d",
+    "source": "News",
+    "title": "NSF data confirm fewer, smaller research awards in fiscal 2026",
+    "url": "https://casrai.org/news/nsf-fy2026-fewer-smaller-research-awards-data-confirm-2026"
    }
   ],
-  "summary": "NSF is on track to issue its lowest number of new grants in four decades, closing fiscal 2026 with over $1 billion unspent and diverting $1.4 billion in congressionally mandated science funds, with social sciences hit especially hard. The cuts have triggered lawsuits (including from CSU System researchers), a congressional probe by a top Science Democrat, and ongoing grant limbo for institutions like UC Berkeley, even as overall federal research spending at universities reportedly rose. As of mid-December, NSF confirmed the funding drop while touting new initiatives, and individual terminations continue, signaling sustained disruption and legal and political contestation over withheld research funding.",
+  "summary": "Over fiscal 2026, NSF issued its lowest number of new grants in four decades, left more than $1 billion unspent, diverted $1.4 billion in congressionally mandated science funds, and gutted social sciences research, prompting a congressional Democratic probe and a lawsuit from CSU System researchers. As of December 2026, NSF data confirm fewer and smaller awards, with some funding withheld illegally and researchers left in the dark by application delays. This points to a sustained contraction and potential existential crisis for federally funded research, particularly in the social sciences.",
   "title": "NSF sharp decline in new research grants"
  },
  "nsf-leadership-turnover": {
