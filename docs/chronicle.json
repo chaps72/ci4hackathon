@@ -171,6 +171,13 @@
     "source": "News",
     "title": "NSF Reports Record $67 Billion in Federal University Research Spending",
     "url": "https://time.news/nsf-reports-record-67-billion-in-federal-university-research-spending/"
+   },
+   {
+    "date": "2026-12-22",
+    "id": "news-d92f1a446868",
+    "source": "News",
+    "title": "White House says it redirected research funding away from Harvard and other elite schools to about 50 universities",
+    "url": "https://www.thecable.ng/trump-cuts-harvard-funding-redirects-research-grants-to-50-varsities/"
    }
   ],
   "summary": "On December 16, 2026, the NSF reported a record $67 billion in federal university research spending, consistent with earlier December reporting that such spending rose last year despite the Trump administration. This suggests that aggregate federal research funding to universities grew even amid specific agency-level cuts and disruptions.",
@@ -281,6 +288,13 @@
     "source": "News",
     "title": "NIH Funding Is Closely Linked to Pharmaceutical Innovation; Exposing the Ideological Nature of \"Reforms\"",
     "url": "https://www.nakedcapitalism.com/2026/11/nih-funding-is-closely-linked-to-pharmaceutical-innovation-exposing-the-ideological-nature-of-reforms.html"
+   },
+   {
+    "date": "2026-12-19",
+    "id": "news-515f54c4a195",
+    "source": "News",
+    "title": "JAMA Health Forum study: NIH grant renewals with flagged terms delayed far more often",
+    "url": "https://jamanetwork.com/journals/jama-health-forum"
    }
   ],
   "summary": "Beginning in July 2026, reporting and a White House admission revealed that the administration used keyword and banned-word lists to cancel billions in research grants targeting climate change, DEI, and gender topics, prompting lawsuits in September and November 2026 arguing NIH violated applicants' First Amendment rights. In November 2026 the Supreme Court rejected the Trump appeal defending the diversity-related cuts, while researchers sought to block further terminations based on 'disfavored terms.' The saga underscores legal momentum against ideologically driven terminations even as the administration continued targeting billions more in funding.",
@@ -681,9 +695,16 @@
     "source": "News",
     "title": "Worst of Times: Collins, ASH Leaders Say Grant Cuts, Politics Threaten Science",
     "url": "https://www.ajmc.com/view/worst-of-times-collins-ash-leaders-say-grant-cuts-politics-threaten-science"
+   },
+   {
+    "date": "2026-12-20",
+    "id": "news-89db5d411da9",
+    "source": "News",
+    "title": "NYT Investigation: Cancer Grants Halted Without Explanation at NCI",
+    "url": "https://www.nytimes.com/"
    }
   ],
-  "summary": "Since mid-2026, NIH under Director Bhattacharya has terminated grants disfavored by the Trump administration\u2014especially health disparities, LGBTQ+/trans health, and research affecting Black communities\u2014disrupting roughly 1 in 30 clinical trials and drawing congressional scrutiny. On November 16, 2026, the Supreme Court rejected Trump's bid to overturn a decision restoring terminated grants, a significant legal setback for the administration. Nonetheless, leaders continue warning in December that grant cuts and politics threaten science and public trust.",
+  "summary": "Beginning in July 2026, NIH under Director Bhattacharya accelerated terminations of grants disfavored by the Trump administration\u2014targeting health disparities, LGBTQ+/trans health, Alzheimer's, and cancer research\u2014disrupting 1 in 30 clinical trials and over 74,000 participants, drawing congressional scrutiny from McCormick and Fetterman. In November 2026 the Supreme Court rejected the administration's bid to overturn a decision restoring terminated grants, but reporting through December shows continued cuts, censored research, and halted NCI cancer grants without explanation. The saga marks a sustained reshaping of federal research funding that has eroded scientific progress and trust, particularly among Black communities, even as some funds are being fought back into place.",
   "title": "NIH grant terminations under Trump priorities"
  },
  "nih-grants-per-pi-cap": {
@@ -1076,6 +1097,13 @@
     "source": "News",
     "title": "The NSF has never gone this long without a permanent leader \u2014 and there's no end in sight",
     "url": "https://www.nature.com/articles/d41586-026-03970-8"
+   },
+   {
+    "date": "2026-12-21",
+    "id": "news-0f9e2dca45d4",
+    "source": "News",
+    "title": "GAO finds NSF major projects delayed and no National Science Board to authorize new awards",
+    "url": "https://casrai.org/news/gao-nsf-infrastructure-delays-no-science-board-antarctic-vessel-2026"
    }
   ],
   "summary": "The NSF has faced prolonged leadership turnover, and in mid-November 2026 a Senate committee canceled its vote on Trump's NSF director nominee after Senator Cassidy rejected the pick for failing to 'stand up for science.' As of early December 2026, the agency has gone longer than ever without a permanent director, with no resolution in sight. The ongoing vacancy creates uncertainty about NSF's direction and priorities, even as questions remain about how much a confirmed director would change.",

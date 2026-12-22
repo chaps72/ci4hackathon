@@ -2821,5 +2821,62 @@
     "agency": "CASRAI"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "summary": "\ud83d\udfe1 4 moderate \u00b7 \ud83d\udcf0 4 press\n\nFederal science funding is being actively reshaped under the administration\u2014cancer and flagged-term grants are stalling and money is shifting away from elite schools\u2014while NIH/NSF structural gaps threaten new awards.\n\n- \ud83d\udd34 **Ongoing: NCI Cancer Grants** \u2014 NCI renewals have halted without explanation, roughly 500 fewer cancer grants than under Biden, shrinking labs and stalling research. [The New York Times](https://www.nytimes.com/)\n- \ud83d\udd34 **Ongoing: Harvard Funding Redirect** \u2014 White House says it redirected research dollars from Harvard and elite schools to ~50 universities, signaling winners and losers in federal allocation. [The Cable](https://www.thecable.ng/trump-cuts-harvard-funding-redirects-research-grants-to-50-varsities/)\n- \ud83d\udfe0 **Ongoing: Flagged-Term Delays** \u2014 NIH renewals with terms like \"climate change\" or \"diversity\" face 30+ day delays 34% vs 17% of the time, risking funding gaps. [JAMA Health Forum](https://jamanetwork.com/journals/jama-health-forum)\n\nRoutine: GAO finds NSF projects delayed with no Science Board to approve awards [CASRAI](https://casrai.org/news/gao-nsf-infrastructure-delays-no-science-board-antarctic-vessel-2026); NIH early-expires two IGNITE neurotherapeutic PARs [NIH](https://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-005.html).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** NYT Investigation: Cancer Grants Halted Without Explanation at NCI \u2014 The New York Times, 2026-12-20\n  https://www.nytimes.com/\n- **Ongoing:** White House says it redirected research funding away from Harvard and other elite schools  \u2014 The Cable, 2026-12-22\n  https://www.thecable.ng/trump-cuts-harvard-funding-redirects-research-grants-to-50-varsities/\n- **Ongoing:** JAMA Health Forum study: NIH grant renewals with flagged terms delayed far more often \u2014 JAMA Health Forum (via secondary reporting), 2026-12-19\n  https://jamanetwork.com/journals/jama-health-forum\n- **Ongoing:** GAO finds NSF major projects delayed and no National Science Board to authorize new awards \u2014 CASRAI (summarizing GAO report), 2026-12-21\n  https://casrai.org/news/gao-nsf-infrastructure-delays-no-science-board-antarctic-vessel-2026\n\n\ud83d\udcc8 Trend watch\nToday's 2 IGNITE early-expiration notices extend a clear NIH pattern of abruptly killing funding opportunities\u2014at least the 7th such \"Notice of Early Expiration\" (PAR/RFA) in roughly three weeks (Dec 4\u201322).\n\n\ud83c\udfdb\ufe0f Government affairs\nThe executive branch is reshaping federal research funding, with the White House redirecting grants away from Harvard and other elite schools toward roughly 50 universities, while NIH has halted NCI cancer grant renewals and delayed renewals containing politically disfavored terms far more often under a screening process begun after January 2025. Separately, GAO found NSF cannot approve new construction awards because the National Science Board has been dismissed, leaving major infrastructure projects delayed.",
+  "items": [
+   {
+    "title": "Notice of Early Expiration of PAR-25-059 &quot;Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial ",
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-005.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of Early Expiration of PAR-25-225 &quot;Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 Clinic",
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-006.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of Early Expiration of PAR-25-059 \"Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not A",
+    "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-005.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   },
+   {
+    "title": "Notice of Early Expiration of PAR-25-225 \"Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 Clinical Tr",
+    "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-006.html",
+    "level": "MODERATE",
+    "agency": "National Institutes of Health"
+   }
+  ],
+  "press": [
+   {
+    "title": "NYT Investigation: Cancer Grants Halted Without Explanation at NCI",
+    "url": "https://www.nytimes.com/",
+    "level": "CRITICAL",
+    "agency": "The New York Times"
+   },
+   {
+    "title": "White House says it redirected research funding away from Harvard and other elite schools to about 50 universities",
+    "url": "https://www.thecable.ng/trump-cuts-harvard-funding-redirects-research-grants-to-50-varsities/",
+    "level": "CRITICAL",
+    "agency": "The Cable"
+   },
+   {
+    "title": "JAMA Health Forum study: NIH grant renewals with flagged terms delayed far more often",
+    "url": "https://jamanetwork.com/journals/jama-health-forum",
+    "level": "HIGH",
+    "agency": "JAMA Health Forum (via secondary reporting)"
+   },
+   {
+    "title": "GAO finds NSF major projects delayed and no National Science Board to authorize new awards",
+    "url": "https://casrai.org/news/gao-nsf-infrastructure-delays-no-science-board-antarctic-vessel-2026",
+    "level": "MODERATE",
+    "agency": "CASRAI (summarizing GAO report)"
+   }
+  ]
  }
 ]
