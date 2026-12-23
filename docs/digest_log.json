@@ -2878,5 +2878,31 @@
     "agency": "CASRAI (summarizing GAO report)"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "summary": "\ud83d\udcf0 3 press\n\nBottom line: Courts are pushing back on science-agency clawbacks even as the administration continues redirecting federal research dollars away from targeted universities\u2014funding stability remains volatile.\n\n- \ud83d\udd34 **Ongoing: DOE grant restoration** \u2014 A federal judge ruled DOE must restore $1.2\u20131.3B in clean-energy and ARCHES hydrogen-hub grants, finding California-targeted terminations unlawful, signaling courts may reverse politically motivated clawbacks [Higher Ed Dive](https://www.highereddive.com/news/judge-orders-energy-department-to-restore-university-of-california-grants/886517/).\n- \ud83d\udd34 **Ongoing: NCI disruption** \u2014 An investigation found NIH's National Cancer Institute made ~500 fewer awards over two years with halted renewals and a quarter workforce cut, threatening cancer research continuity [NYT/Inquirer](https://www.inquirer.com/health/cancer-research-funding-trump-20261221.html).\n- \ud83d\udd34 **Ongoing: Harvard reallocation** \u2014 Officials are redirecting research funding from elite schools\u2014including a ~$156M (20%) NIH decline at Harvard\u2014to roughly 50 other universities, creating both risk and potential opportunity [Breitbart](https://www.breitbart.com/politics/2026/12/21/trump-administration-bleeds-harvard-of-156-million-in-nih-funding-while-yale-others-see-funding-boost/).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** Judge orders Energy Department to restore University of California grants \u2014 Higher Ed Dive, 2026-12-21\n  https://www.highereddive.com/news/judge-orders-energy-department-to-restore-university-of-california-grants/886517/\n- **Ongoing:** Trump Administration Redirects Federal Research Funding Away From Harvard \u2014 Breitbart / multiple wires, 2026-12-21\n  https://www.breitbart.com/politics/2026/12/21/trump-administration-bleeds-harvard-of-156-million-in-nih-funding-while-yale-others-see-funding-boost/\n- **Ongoing:** Cancer research has been disrupted under Trump (NCI grant terminations investigation) \u2014 The New York Times (via The Philadelphia Inquirer), 2026-12-21\n  https://www.inquirer.com/health/cancer-research-funding-trump-20261221.html\n\n\ud83d\udcc8 Trend watch\nToday's UC court-restoration ruling is at least the 4th court item favoring UC researchers against the administration's grant cuts in three weeks (Dec. 1, Dec. 18, Dec. 20, Dec. 21).\n\n\ud83c\udfdb\ufe0f Government affairs\nA federal judge ordered the Department of Energy to restore more than $1.2\u20131.3 billion in canceled clean-energy and hydrogen-hub grants to University of California researchers, finding the terminations politically motivated and unlawful. Separately, the administration is redirecting federal research dollars away from targeted institutions\u2014including an NIH decline of roughly $156 million at Harvard reallocated to about 50 other universities\u2014while a reported NCI grantmaking overhaul yielded roughly 500 fewer awards, halted renewals, and a quarter reduction in NCI workforce.",
+  "items": [],
+  "press": [
+   {
+    "title": "Judge orders Energy Department to restore University of California grants",
+    "url": "https://www.highereddive.com/news/judge-orders-energy-department-to-restore-university-of-california-grants/886517/",
+    "level": "CRITICAL",
+    "agency": "Higher Ed Dive"
+   },
+   {
+    "title": "Trump Administration Redirects Federal Research Funding Away From Harvard",
+    "url": "https://www.breitbart.com/politics/2026/12/21/trump-administration-bleeds-harvard-of-156-million-in-nih-funding-while-yale-others-see-funding-boost/",
+    "level": "CRITICAL",
+    "agency": "Breitbart / multiple wires"
+   },
+   {
+    "title": "Cancer research has been disrupted under Trump (NCI grant terminations investigation)",
+    "url": "https://www.inquirer.com/health/cancer-research-funding-trump-20261221.html",
+    "level": "CRITICAL",
+    "agency": "The New York Times (via The Philadelphia Inquirer)"
+   }
+  ]
  }
 ]

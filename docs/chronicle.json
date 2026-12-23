@@ -158,9 +158,16 @@
     "source": "News",
     "title": "Trump administration loses another round in court battle over cuts to UC research grants",
     "url": "https://calmatters.org/education/higher-education/2026/12/uc-researchers-grant-lawsuit-ruling/"
+   },
+   {
+    "date": "2026-12-21",
+    "id": "news-29afdc24d294",
+    "source": "News",
+    "title": "Judge orders Energy Department to restore University of California grants",
+    "url": "https://www.highereddive.com/news/judge-orders-energy-department-to-restore-university-of-california-grants/886517/"
    }
   ],
-  "summary": "A federal judge ordered the Trump administration to return $1.3 billion in terminated clean energy grants to UC and California researchers on December 18, 2026, and the administration lost another round in the court battle two days later. The case currently stands as a legal win for the universities, signaling that courts may require the restoration of unlawfully cut research funding.",
+  "summary": "After the Trump administration terminated clean energy grants to the University of California and California researchers, federal courts ruled against the government in multiple rounds in December 2026. A judge ordered the Energy Department to restore the UC grants and return $1.3 billion in funding. The legal outcome currently favors the universities, requiring restoration of the terminated grants.",
   "title": "DOE clean energy grant terminations and legal challenge"
  },
  "federal-university-research-spending-trends": {
@@ -356,9 +363,16 @@
     "source": "News",
     "title": "US appeals court weighs Trump's block on Harvard research funding",
     "url": "https://www.yahoo.com/news/politics/articles/us-appeals-court-weighs-trumps-100901225.html"
+   },
+   {
+    "date": "2026-12-21",
+    "id": "news-5620e570ccb1",
+    "source": "News",
+    "title": "Trump Administration Redirects Federal Research Funding Away From Harvard",
+    "url": "https://www.breitbart.com/politics/2026/12/21/trump-administration-bleeds-harvard-of-156-million-in-nih-funding-while-yale-others-see-funding-boost/"
    }
   ],
-  "summary": "Harvard is pursuing a court challenge against the Trump administration's block on its research funding, and in July 2026 roughly three dozen peer institutions backed its legal fight. As of October 2026, a US appeals court is weighing the administration's funding block, leaving the matter unresolved. The outcome could set a significant precedent for federal research funding and higher education institutions broadly.",
+  "summary": "Harvard's court fight against the Trump administration's block on its research funding drew support from three dozen peer institutions in July 2026, and a federal appeals court weighed the dispute in October. As of December 21, 2026, the administration has moved to redirect federal research funding away from Harvard, indicating the funding fight remains unresolved and ongoing.",
   "title": "Harvard research funding freeze and legal challenge"
  },
  "hhs-section-504-disability-rule": {
@@ -702,9 +716,16 @@
     "source": "News",
     "title": "NYT Investigation: Cancer Grants Halted Without Explanation at NCI",
     "url": "https://www.nytimes.com/"
+   },
+   {
+    "date": "2026-12-21",
+    "id": "news-910dd8810b4e",
+    "source": "News",
+    "title": "Cancer research has been disrupted under Trump (NCI grant terminations investigation)",
+    "url": "https://www.inquirer.com/health/cancer-research-funding-trump-20261221.html"
    }
   ],
-  "summary": "Beginning in July 2026, NIH under Director Bhattacharya accelerated terminations of grants disfavored by the Trump administration\u2014targeting health disparities, LGBTQ+/trans health, Alzheimer's, and cancer research\u2014disrupting 1 in 30 clinical trials and over 74,000 participants, drawing congressional scrutiny from McCormick and Fetterman. In November 2026 the Supreme Court rejected the administration's bid to overturn a decision restoring terminated grants, but reporting through December shows continued cuts, censored research, and halted NCI cancer grants without explanation. The saga marks a sustained reshaping of federal research funding that has eroded scientific progress and trust, particularly among Black communities, even as some funds are being fought back into place.",
+  "summary": "Throughout 2026 the NIH under Director Bhattacharya terminated large numbers of grants aligned with Trump administration priorities\u2014including health disparities, LGBTQ+, Alzheimer's, and cancer research\u2014disrupting roughly 1 in 30 clinical trials and over 74,000 participants, drawing congressional scrutiny and warnings from scientific leaders. In November 2026 the Supreme Court rejected the administration's bid to appeal a decision restoring terminated grants, a significant setback for the cuts. Despite that ruling, investigations in December 2026 revealed continued unexplained grant terminations at NCI, meaning the disruption and uncertainty for researchers persist.",
   "title": "NIH grant terminations under Trump priorities"
  },
  "nih-grants-per-pi-cap": {
