@@ -165,9 +165,16 @@
     "source": "News",
     "title": "Judge orders Energy Department to restore University of California grants",
     "url": "https://www.highereddive.com/news/judge-orders-energy-department-to-restore-university-of-california-grants/886517/"
+   },
+   {
+    "date": "2026-12-22",
+    "id": "news-66a41ee54fca",
+    "source": "News",
+    "title": "Judge restores energy grants to University of California after finding termination was politically motivated",
+    "url": "https://www.science.org/content/article/judge-restores-energy-grants-university-california-after-finding-termination-was"
    }
   ],
-  "summary": "After the Trump administration terminated clean energy grants to the University of California and California researchers, federal courts ruled against the government in multiple rounds in December 2026. A judge ordered the Energy Department to restore the UC grants and return $1.3 billion in funding. The legal outcome currently favors the universities, requiring restoration of the terminated grants.",
+  "summary": "In mid-to-late December 2026, a series of court rulings went against the Trump administration over its termination of clean energy grants to the University of California and California researchers, including a December 18 order to return $1.3B and subsequent rulings on December 20, 21, and 22. The December 22 ruling found the terminations were politically motivated and ordered the DOE to restore the grants, so the current standing favors UC with restored funding, though it underscores ongoing litigation risk around federally terminated awards.",
   "title": "DOE clean energy grant terminations and legal challenge"
  },
  "federal-university-research-spending-trends": {
@@ -185,9 +192,16 @@
     "source": "News",
     "title": "White House says it redirected research funding away from Harvard and other elite schools to about 50 universities",
     "url": "https://www.thecable.ng/trump-cuts-harvard-funding-redirects-research-grants-to-50-varsities/"
+   },
+   {
+    "date": "2026-12-24",
+    "id": "news-ce93d8352423",
+    "source": "News",
+    "title": "Federal science grants to NYC universities plunge to $566 million, lowest since 2006",
+    "url": "https://bushwickdaily.com/news/federal-science-grants-to-nyc-universities-plunge-to-566-million-lowest-since-2006/"
    }
   ],
-  "summary": "On December 16, 2026, the NSF reported a record $67 billion in federal university research spending, consistent with earlier December reporting that such spending rose last year despite the Trump administration. This suggests that aggregate federal research funding to universities grew even amid specific agency-level cuts and disruptions.",
+  "summary": "NSF reported a record $67 billion in federal university research spending on December 16, 2026, but the picture is uneven: on December 22 the White House said it had redirected funding away from Harvard and other elite schools to about 50 universities, and on December 24 federal science grants to NYC universities were reported at $566 million, the lowest since 2006. Overall federal spending is at a high while being redistributed, meaning institutional outcomes now depend heavily on whether a university is favored or disfavored in that reallocation.",
   "title": "Federal university research spending trends"
  },
  "government-shutdown-grantmaking-disruption": {
@@ -423,9 +437,16 @@
     "source": "NIH Guide",
     "title": "USG Policy for Stopping High-Risk Life Sciences Research",
     "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-101.html"
+   },
+   {
+    "date": "2026-12-21",
+    "id": "news-3417122fc70a",
+    "source": "News",
+    "title": "HHS and NIH release guidance for implementing the U.S. policy for stopping high-risk life sciences research",
+    "url": "https://osp.od.nih.gov/hhs-and-nih-release-guidance-and-instructions-for-implementing-the-usg-policy-for-stopping-high-risk-life-sciences-research/"
    }
   ],
-  "summary": "On July 28, 2026, the U.S. Government issued a policy for stopping high-risk life sciences research. The policy currently stands as newly announced, and its implementation details and scope of application remain to be clarified. For the research office, this signals a need to review affected life sciences projects for compliance with the new federal requirements.",
+  "summary": "The USG issued its Policy for Stopping High-Risk Life Sciences Research on July 28, 2026, and on December 21, 2026, HHS and NIH followed with guidance for implementing it. The policy is now moving into its operational phase, meaning the research office should prepare for new compliance and oversight requirements tied to high-risk life sciences work.",
   "title": "USG policy for stopping high-risk life sciences research"
  },
  "ies-staff-cuts-research-statistics": {

@@ -2904,5 +2904,31 @@
     "agency": "The New York Times (via The Philadelphia Inquirer)"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "summary": "\ud83d\udcf0 3 press\n\n**Bottom line:** Two tracked federal matters advanced\u2014new life-sciences oversight guidance carries compliance obligations, and a court restored terminated DOE grants\u2014while federal funding to peer institutions continues falling.\n\n- \ud83d\udfe0 **Ongoing: High-Risk Life Sciences Policy** \u2014 HHS/NIH issued implementation guidance barring federal funding for certain high-risk research and establishing annually reviewed entities-of-concern lists ahead of a January 2027 deadline, requiring us to assess affected projects now [NIH](https://osp.od.nih.gov/hhs-and-nih-release-guidance-and-instructions-for-implementing-the-usg-policy-for-stopping-high-risk-life-sciences-research/).\n- \ud83d\udfe0 **Ongoing: DOE Grant Terminations** \u2014 A federal judge ordered DOE to reinstate 12 terminated UC grants (~$1.25B), finding the cancellations politically motivated and unconstitutional, a potentially useful precedent for contesting our own terminations [Science](https://www.science.org/content/article/judge-restores-energy-grants-university-california-after-finding-termination-was).\n\nFor awareness: federal science grants to NYC universities fell to ~$566M, the lowest since 2006, underscoring sector-wide funding pressure [Bushwick Daily](https://bushwickdaily.com/news/federal-science-grants-to-nyc-universities-plunge-to-566-million-lowest-since-2006/).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** HHS and NIH release guidance for implementing the U.S. policy for stopping high-risk life  \u2014 NIH Office of Science Policy, 2026-12-21\n  https://osp.od.nih.gov/hhs-and-nih-release-guidance-and-instructions-for-implementing-the-usg-policy-for-stopping-high-risk-life-sciences-research/\n- **Ongoing:** Judge restores energy grants to University of California after finding termination was pol \u2014 Science, 2026-12-22\n  https://www.science.org/content/article/judge-restores-energy-grants-university-california-after-finding-termination-was\n- **Ongoing:** Federal science grants to NYC universities plunge to $566 million, lowest since 2006 \u2014 Bushwick Daily, 2026-12-24\n  https://bushwickdaily.com/news/federal-science-grants-to-nyc-universities-plunge-to-566-million-lowest-since-2006/\n\n\ud83d\udcc8 Trend watch\nToday's UC energy-grant restoration marks at least the 4th court win against politically motivated research-grant terminations logged in the past week (Dec 18 Berkeleyside, Dec 20 CalMatters, Dec 21 Higher Ed Dive).\n\n\ud83c\udfdb\ufe0f Government affairs\nHHS and NIH released implementation guidance for the government-wide policy barring federal funding for certain high-risk life sciences research, establishing a risk-based oversight framework and entities-of-concern lists ahead of a January 2027 deadline. On the executive-branch litigation front, a federal judge ordered the Department of Energy to reinstate 12 terminated University of California grants totaling about $1.25 billion after finding the cancellations were politically motivated and violated the Equal Protection Clause.",
+  "items": [],
+  "press": [
+   {
+    "title": "HHS and NIH release guidance for implementing the U.S. policy for stopping high-risk life sciences research",
+    "url": "https://osp.od.nih.gov/hhs-and-nih-release-guidance-and-instructions-for-implementing-the-usg-policy-for-stopping-high-risk-life-sciences-research/",
+    "level": "HIGH",
+    "agency": "NIH Office of Science Policy"
+   },
+   {
+    "title": "Judge restores energy grants to University of California after finding termination was politically motivated",
+    "url": "https://www.science.org/content/article/judge-restores-energy-grants-university-california-after-finding-termination-was",
+    "level": "HIGH",
+    "agency": "Science"
+   },
+   {
+    "title": "Federal science grants to NYC universities plunge to $566 million, lowest since 2006",
+    "url": "https://bushwickdaily.com/news/federal-science-grants-to-nyc-universities-plunge-to-566-million-lowest-since-2006/",
+    "level": "INFO",
+    "agency": "Bushwick Daily"
+   }
+  ]
  }
 ]
