@@ -2930,5 +2930,31 @@
     "agency": "Bushwick Daily"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "summary": "\ud83d\udcf0 3 press\n\nFederal funding pressure and leadership instability are hitting university research directly as we enter 2027, warranting proactive budget and grants-planning.\n\n- \ud83d\udfe0 **Ongoing:** **University layoffs** \u2014 a sector tracker reports continued 2026 budget cuts and research-staff layoffs driven by lost federal grants and higher endowment taxes at peers like Johns Hopkins and Minnesota, signaling sustained pressure on our research finances. [CASRAI](https://casrai.org/news/university-layoffs-budget-cuts-summer-2026)\n- \ud83d\udfe0 **Ongoing:** **NSF leadership vacuum** \u2014 NSF enters 2027 with no director, deputy, or governing board for the first time in its history after Brian Stone's Dec. 31 retirement, amid sharp award cuts, injecting uncertainty into grant decisions. [CASRAI](https://casrai.org/news/nsf-no-director-deputy-board-stone-retires-2026)\n\nInformational: other federal science agencies also begin 2027 missing key leaders, per AIP's year-end roundup. [AIP FYI](https://www.aip.org/fyi/the-week-of-december-28-2026)",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** University Budget Cuts & Layoffs 2026: Who and Why \u2014 CASRAI, 2026-12-27\n  https://casrai.org/news/university-layoffs-budget-cuts-summer-2026\n- **Ongoing:** Science Policy This Week: Dec. 28, 2026 \u2014 Science agencies end 2026 in leadership limbo \u2014 AIP FYI (American Institute of Physics), 2026-12-28\n  https://www.aip.org/fyi/the-week-of-december-28-2026\n- **Ongoing:** NSF Starts 2027 With No Director or Board \u2014 CASRAI, 2026-12-29\n  https://casrai.org/news/nsf-no-director-deputy-board-stone-retires-2026\n\n\ud83d\udcc8 Trend watch\nToday's items extend an ongoing NSF leadership-vacuum thread, marking at least the 5th item on NSF's leaderless state since early December (Dec. 9 Physics Today, Dec. 8 Nature, Dec. 14 funding-drop, Dec. 21 GAO/no-National-Science-Board).\n\n\ud83c\udfdb\ufe0f Government affairs\nNSF enters 2027 with no director, deputy director, or governing board following acting director Brian Stone's December 31 retirement, amid sharp cuts to NSF award numbers and restructuring during 2026, with other federal science agencies also missing key leaders. Reduced federal grant support and higher endowment taxes have continued to drive university budget cuts and research-staff layoffs at institutions including Johns Hopkins and the University of Minnesota.",
+  "items": [],
+  "press": [
+   {
+    "title": "University Budget Cuts & Layoffs 2026: Who and Why",
+    "url": "https://casrai.org/news/university-layoffs-budget-cuts-summer-2026",
+    "level": "MODERATE",
+    "agency": "CASRAI"
+   },
+   {
+    "title": "Science Policy This Week: Dec. 28, 2026 \u2014 Science agencies end 2026 in leadership limbo",
+    "url": "https://www.aip.org/fyi/the-week-of-december-28-2026",
+    "level": "INFO",
+    "agency": "AIP FYI (American Institute of Physics)"
+   },
+   {
+    "title": "NSF Starts 2027 With No Director or Board",
+    "url": "https://casrai.org/news/nsf-no-director-deputy-board-stone-retires-2026",
+    "level": "INFO",
+    "agency": "CASRAI"
+   }
+  ]
  }
 ]

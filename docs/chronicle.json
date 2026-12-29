@@ -1146,9 +1146,23 @@
     "source": "News",
     "title": "GAO finds NSF major projects delayed and no National Science Board to authorize new awards",
     "url": "https://casrai.org/news/gao-nsf-infrastructure-delays-no-science-board-antarctic-vessel-2026"
+   },
+   {
+    "date": "2026-12-28",
+    "id": "news-38b3c793b4b5",
+    "source": "News",
+    "title": "Science Policy This Week: Dec. 28, 2026 \u2014 Science agencies end 2026 in leadership limbo",
+    "url": "https://www.aip.org/fyi/the-week-of-december-28-2026"
+   },
+   {
+    "date": "2026-12-29",
+    "id": "news-73068e9b529b",
+    "source": "News",
+    "title": "NSF Starts 2027 With No Director or Board",
+    "url": "https://casrai.org/news/nsf-no-director-deputy-board-stone-retires-2026"
    }
   ],
-  "summary": "The NSF has faced prolonged leadership turnover, and in mid-November 2026 a Senate committee canceled its vote on Trump's NSF director nominee after Senator Cassidy rejected the pick for failing to 'stand up for science.' As of early December 2026, the agency has gone longer than ever without a permanent director, with no resolution in sight. The ongoing vacancy creates uncertainty about NSF's direction and priorities, even as questions remain about how much a confirmed director would change.",
+  "summary": "Since mid-November 2026, NSF's leadership vacancy has deepened: the Senate Committee canceled its vote and Senator Cassidy rejected Trump's nominee for failing to 'stand up for science,' leaving the agency without a permanent director for an unprecedented stretch. As of late December 2026, NSF is heading into 2027 with neither a director nor a National Science Board, and GAO has found major projects delayed with no board to authorize new awards. This leadership limbo means stalled decision-making and award approvals that could directly disrupt grant pipelines for research institutions.",
   "title": "NSF leadership turnover"
  },
  "nsf-metascience-office": {
@@ -1728,9 +1742,16 @@
     "source": "News",
     "title": "Nine charts that reveal the impact of Trump's second term on science and chemistry",
     "url": "https://www.chemistryworld.com/news/nine-charts-that-reveal-the-impact-of-trumps-second-term-on-science-and-chemistry/4024609.article"
+   },
+   {
+    "date": "2026-12-27",
+    "id": "news-51aea881a881",
+    "source": "News",
+    "title": "University Budget Cuts & Layoffs 2026: Who and Why",
+    "url": "https://casrai.org/news/university-layoffs-budget-cuts-summer-2026"
    }
   ],
-  "summary": "As of December 2026, analysis has documented the cumulative effects of the Trump second term on the federal scientific workforce, with data visualizations highlighting changes affecting science and chemistry. This points to measurable disruption in federal science staffing that researchers may need to factor into funding and collaboration plans.",
+  "summary": "Reporting through December 2026 has documented the cumulative effects of the Trump second term on the federal scientific workforce, including charted impacts on science and chemistry and subsequent university budget cuts and layoffs. The saga currently stands as an unfolding assessment of how federal policy shifts are driving job losses and institutional contraction across the research sector. For a university research office, this signals continued pressure on budgets, staffing, and the broader funding environment.",
   "title": "Trump second-term impact on federal scientific workforce"
  },
  "us-science-brain-drain": {
