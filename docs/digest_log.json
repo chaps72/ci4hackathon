@@ -2956,5 +2956,37 @@
     "agency": "CASRAI"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "summary": "\ud83d\udcf0 4 press\n\n**Bottom line:** Courts are pushing back on several administration research-funding cuts, but federal money is contracting and shifting away from major universities\u2014budget planning should assume volatility.\n\n\ud83d\udd34 **Ongoing:** **Harvard defunding** \u2014 White House publicly defended redirecting research funds away from elite schools, following ~$156M in NIH money shifted from Harvard, signaling continued targeting of top research universities [Yahoo News](https://www.yahoo.com/news/politics/articles/white-house-says-defunding-harvard-003004761.html).\n\n\ud83d\udfe0 **Ongoing:** **NSF social-science stay** \u2014 A judge blocked NSF from eliminating its SBE directorate and ordered it to keep processing proposals, preserving a major social-science funding stream [Bloomberg Law](https://news.bloomberglaw.com/ip-law/trump-administration-blocked-from-shutting-social-science-unit).\n\n\ud83d\udfe0 **Ongoing:** **Duke grant ruling** \u2014 A federal judge found the Education Department unlawfully terminated a $49.8M Duke grant by skipping notice-and-comment, strengthening challenges to grant cancellations [The Duke Chronicle](https://dukechronicle.com/article/duke-university-court-rules-education-department-unlawfully-terminated-50-million-grant-to-dcri-for-high-poverty-schools-fscs-20261229).\n\nFor awareness: NIH is posting roughly a quarter of its prior funding opportunities despite a flat budget [FormerNIH](https://formernih.substack.com/p/nearly-two-years-in-nih-is-posting).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** White House Says 'Defunding Harvard' as Trump Administration Warns Research Money Shouldn' \u2014 Yahoo News, 2026-12-29\n  https://www.yahoo.com/news/politics/articles/white-house-says-defunding-harvard-003004761.html\n- **Ongoing:** Court rules Education Department unlawfully ended $50 million grant to Duke \u2014 The Duke Chronicle, 2026-12-29\n  https://dukechronicle.com/article/duke-university-court-rules-education-department-unlawfully-terminated-50-million-grant-to-dcri-for-high-poverty-schools-fscs-20261229\n- **Ongoing:** Trump Administration Blocked From Shutting Social Science Unit \u2014 Bloomberg Law, 2026-12-30\n  https://news.bloomberglaw.com/ip-law/trump-administration-blocked-from-shutting-social-science-unit\n- **Ongoing:** Nearly Two Years In: NIH Is Posting a Quarter as Many Funding Opportunities \u2014 FormerNIH (Substack), 2026-12-29\n  https://formernih.substack.com/p/nearly-two-years-in-nih-is-posting\n\n\ud83d\udcc8 Trend watch\nToday's court rulings against Education Dept (Duke) and NSF's social-science closure extend a multi-week run of judicial reversals of politically-motivated grant terminations\u2014the 4th such court action in two weeks (UC clean-energy 12/18, UC research 12/20\u201322, Duke and NSF social-science unit 12/29).\n\n\ud83c\udfdb\ufe0f Government affairs\nThe White House is publicly defending its redirection of federal research funding away from Harvard and other elite institutions, while federal courts have blocked two administration actions\u2014ruling the Education Department unlawfully terminated a $49.8 million Duke grant by skipping notice-and-comment procedures, and staying NSF's attempt to eliminate its Social, Behavioral, and Economic Sciences directorate. Separately, NIH is posting roughly a quarter of its prior funding opportunity announcements despite a flat budget, signaling fewer solicitations reaching researchers.",
+  "items": [],
+  "press": [
+   {
+    "title": "White House Says 'Defunding Harvard' as Trump Administration Warns Research Money Shouldn't Go to a Handful of Elite Coastal Universities",
+    "url": "https://www.yahoo.com/news/politics/articles/white-house-says-defunding-harvard-003004761.html",
+    "level": "CRITICAL",
+    "agency": "Yahoo News"
+   },
+   {
+    "title": "Court rules Education Department unlawfully ended $50 million grant to Duke",
+    "url": "https://dukechronicle.com/article/duke-university-court-rules-education-department-unlawfully-terminated-50-million-grant-to-dcri-for-high-poverty-schools-fscs-20261229",
+    "level": "HIGH",
+    "agency": "The Duke Chronicle"
+   },
+   {
+    "title": "Trump Administration Blocked From Shutting Social Science Unit",
+    "url": "https://news.bloomberglaw.com/ip-law/trump-administration-blocked-from-shutting-social-science-unit",
+    "level": "HIGH",
+    "agency": "Bloomberg Law"
+   },
+   {
+    "title": "Nearly Two Years In: NIH Is Posting a Quarter as Many Funding Opportunities",
+    "url": "https://formernih.substack.com/p/nearly-two-years-in-nih-is-posting",
+    "level": "MODERATE",
+    "agency": "FormerNIH (Substack)"
+   }
+  ]
  }
 ]

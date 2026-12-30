@@ -172,9 +172,16 @@
     "source": "News",
     "title": "Judge restores energy grants to University of California after finding termination was politically motivated",
     "url": "https://www.science.org/content/article/judge-restores-energy-grants-university-california-after-finding-termination-was"
+   },
+   {
+    "date": "2026-12-29",
+    "id": "news-a362a827f9d7",
+    "source": "News",
+    "title": "Court rules Education Department unlawfully ended $50 million grant to Duke",
+    "url": "https://dukechronicle.com/article/duke-university-court-rules-education-department-unlawfully-terminated-50-million-grant-to-dcri-for-high-poverty-schools-fscs-20261229"
    }
   ],
-  "summary": "In mid-to-late December 2026, a series of court rulings went against the Trump administration over its termination of clean energy grants to the University of California and California researchers, including a December 18 order to return $1.3B and subsequent rulings on December 20, 21, and 22. The December 22 ruling found the terminations were politically motivated and ordered the DOE to restore the grants, so the current standing favors UC with restored funding, though it underscores ongoing litigation risk around federally terminated awards.",
+  "summary": "Courts have repeatedly ruled against the administration's termination of clean energy and research grants, with a judge in mid-December 2026 ordering the return of $1.3B in grants to UC and California researchers and the Energy Department to restore UC funding after finding the terminations politically motivated. A late-December ruling further found the Education Department unlawfully ended a $50 million grant to Duke. The consistent string of court losses establishes favorable legal precedent for universities challenging politically motivated grant cancellations.",
   "title": "DOE clean energy grant terminations and legal challenge"
  },
  "federal-university-research-spending-trends": {
@@ -384,9 +391,16 @@
     "source": "News",
     "title": "Trump Administration Redirects Federal Research Funding Away From Harvard",
     "url": "https://www.breitbart.com/politics/2026/12/21/trump-administration-bleeds-harvard-of-156-million-in-nih-funding-while-yale-others-see-funding-boost/"
+   },
+   {
+    "date": "2026-12-29",
+    "id": "news-cc7eb2b14be4",
+    "source": "News",
+    "title": "White House Says 'Defunding Harvard' as Trump Administration Warns Research Money Shouldn't Go to a Handful of Elite Coastal Universities",
+    "url": "https://www.yahoo.com/news/politics/articles/white-house-says-defunding-harvard-003004761.html"
    }
   ],
-  "summary": "Harvard's court fight against the Trump administration's block on its research funding drew support from three dozen peer institutions in July 2026, and a federal appeals court weighed the dispute in October. As of December 21, 2026, the administration has moved to redirect federal research funding away from Harvard, indicating the funding fight remains unresolved and ongoing.",
+  "summary": "The Trump administration's freeze on Harvard research funding is being litigated, with roughly three dozen peer universities backing Harvard's court fight and a US appeals court weighing the block as of October 2026. By late December, the administration had moved to redirect federal research funding away from Harvard, with the White House framing it as 'defunding Harvard' and warning that research money shouldn't flow to a handful of elite coastal universities. The case signals broad institutional exposure to politically driven funding decisions and escalating federal pressure on elite research institutions.",
   "title": "Harvard research funding freeze and legal challenge"
  },
  "hhs-section-504-disability-rule": {
@@ -1084,9 +1098,16 @@
     "source": "News",
     "title": "NSF data confirm fewer, smaller research awards in fiscal 2026",
     "url": "https://casrai.org/news/nsf-fy2026-fewer-smaller-research-awards-data-confirm-2026"
+   },
+   {
+    "date": "2026-12-29",
+    "id": "news-53d55077abf1",
+    "source": "News",
+    "title": "Nearly Two Years In: NIH Is Posting a Quarter as Many Funding Opportunities",
+    "url": "https://formernih.substack.com/p/nearly-two-years-in-nih-is-posting"
    }
   ],
-  "summary": "Over fiscal 2026, NSF issued its lowest number of new grants in four decades, left more than $1 billion unspent, diverted $1.4 billion in congressionally mandated science funds, and gutted social sciences research, prompting a congressional Democratic probe and a lawsuit from CSU System researchers. As of December 2026, NSF data confirm fewer and smaller awards, with some funding withheld illegally and researchers left in the dark by application delays. This points to a sustained contraction and potential existential crisis for federally funded research, particularly in the social sciences.",
+  "summary": "NSF is on track to issue the fewest new grants in four decades, ending fiscal 2026 with over $1 billion unspent\u2014including roughly $1.4 billion diverted from congressionally mandated science funding\u2014and has sharply gutted its social sciences research, prompting a congressional probe and lawsuits from CSU and others. Despite overall federal research spending at universities rising last year, NSF has confirmed a funding drop and fewer, smaller awards, with specific terminations (e.g., a Utah State coyote study) and NIH posting a quarter as many funding opportunities. Researchers face significant delays, uncertainty, and an existential crisis in the social sciences, though some UC researchers have notched legal wins while others, like UC Berkeley, remain in limbo.",
   "title": "NSF sharp decline in new research grants"
  },
  "nsf-leadership-turnover": {
@@ -1249,9 +1270,16 @@
     "source": "News",
     "title": "FABBS Files Lawsuit to Save SBE Directorate at NSF",
     "url": "https://fabbs.org/news/2026/11/fabbs-files-lawsuit-to-save-sbe-directorate-at-nsf/"
+   },
+   {
+    "date": "2026-12-30",
+    "id": "news-cb92e7265cc2",
+    "source": "News",
+    "title": "Trump Administration Blocked From Shutting Social Science Unit",
+    "url": "https://news.bloomberglaw.com/ip-law/trump-administration-blocked-from-shutting-social-science-unit"
    }
   ],
-  "summary": "In November 2026, researchers, faculty, and scholarly societies\u2014including FABBS\u2014filed lawsuits to block NSF's plan to dismantle or defund its Social, Behavioral, and Economic (SBE) sciences directorate. The litigation expanded into December, with additional researchers and societies suing over the planned closure. The dispute remains unresolved in the courts, with the directorate's fate hinging on the outcome.",
+  "summary": "Beginning in November 2026, researchers, faculty, scientific societies, and FABBS filed multiple lawsuits to block NSF from dismantling its social, behavioral, and economic (SBE) science directorate. On December 30, 2026, the Trump administration was blocked from shutting down the social science unit. The ruling preserves a major funding pathway for social and behavioral science research, at least for now.",
   "title": "NSF plan to defund social/behavioral science directorate"
  },
  "nucleic-acid-synthesis-screening": {
