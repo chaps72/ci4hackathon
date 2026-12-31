@@ -184,6 +184,19 @@
   "summary": "Courts have repeatedly ruled against the administration's termination of clean energy and research grants, with a judge in mid-December 2026 ordering the return of $1.3B in grants to UC and California researchers and the Energy Department to restore UC funding after finding the terminations politically motivated. A late-December ruling further found the Education Department unlawfully ended a $50 million grant to Duke. The consistent string of court losses establishes favorable legal precedent for universities challenging politically motivated grant cancellations.",
   "title": "DOE clean energy grant terminations and legal challenge"
  },
+ "education-dept-grant-terminations": {
+  "events": [
+   {
+    "date": "2026-12-29",
+    "id": "news-c6881f69f053",
+    "source": "News",
+    "title": "Court rules Education Department unlawfully terminated $134M in multi-year grants, including university-held awards",
+    "url": "https://casrai.org/news/education-department-grant-continuation-ruling-sooknanan-2026"
+   }
+  ],
+  "summary": "On December 29, 2026, a court ruled that the Education Department unlawfully terminated $134M in multi-year grants, including awards held by universities. This decision supports the restoration of affected funding, and institutions with terminated Education Department grants should assess whether their awards fall within the scope of the ruling.",
+  "title": "Education Department grant terminations and legal challenge"
+ },
  "federal-university-research-spending-trends": {
   "events": [
    {
@@ -515,6 +528,19 @@
   ],
   "summary": "On October 15, 2026, NIH issued a Request for Information seeking input on opportunities to reduce administrative burden in extramural research. The RFI is currently open for public and institutional comment, offering the research community a channel to shape potential streamlining of NIH grant processes.",
   "title": "NIH RFI on reducing administrative burden in extramural research"
+ },
+ "nih-ai-misconduct-clawbacks": {
+  "events": [
+   {
+    "date": "2026-12-31",
+    "id": "news-d77a0ca0a4bc",
+    "source": "News",
+    "title": "NIH vows to claw back grant money after AI audits flag ~750 papers for alleged data falsification",
+    "url": "https://casrai.org/news/hhs-claw-back-nih-grants-ai-flagged-papers-two-findings-2026"
+   }
+  ],
+  "summary": "On December 31, 2026, NIH announced it would claw back grant money after AI-driven audits flagged roughly 750 papers for alleged data falsification. This signals a new enforcement approach using automated misconduct detection, and researchers should be aware that flagged work could trigger funding recovery actions, though the reliability and process of these AI audits remain untested.",
+  "title": "NIH AI-driven research misconduct audits and grant clawbacks"
  },
  "nih-biosafety-policy": {
   "events": [
@@ -1277,9 +1303,16 @@
     "source": "News",
     "title": "Trump Administration Blocked From Shutting Social Science Unit",
     "url": "https://news.bloomberglaw.com/ip-law/trump-administration-blocked-from-shutting-social-science-unit"
+   },
+   {
+    "date": "2026-12-29",
+    "id": "news-535e60723837",
+    "source": "News",
+    "title": "Federal judge temporarily blocks NSF from closing its Social, Behavioral and Economic Sciences directorate",
+    "url": "https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders"
    }
   ],
-  "summary": "Beginning in November 2026, researchers, faculty, scientific societies, and FABBS filed multiple lawsuits to block NSF from dismantling its social, behavioral, and economic (SBE) science directorate. On December 30, 2026, the Trump administration was blocked from shutting down the social science unit. The ruling preserves a major funding pathway for social and behavioral science research, at least for now.",
+  "summary": "In November 2026, researchers, faculty, and scientific societies (including FABBS) filed lawsuits to block NSF's plan to defund and dismantle its Social, Behavioral and Economic Sciences (SBE) directorate. In late December 2026, a federal judge temporarily blocked the Trump administration from closing the directorate. The directorate remains operational for now, but its fate depends on ongoing litigation, so researchers relying on SBE funding should monitor the case closely.",
   "title": "NSF plan to defund social/behavioral science directorate"
  },
  "nucleic-acid-synthesis-screening": {

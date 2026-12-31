@@ -2988,5 +2988,31 @@
     "agency": "FormerNIH (Substack)"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "summary": "\ud83d\udcf0 3 press\n\nBottom line: Three court and agency actions this week directly affect federal awards\u2014two favorable rulings restore or pause cuts, while NIH signals aggressive clawbacks that could outpace its own misconduct rules.\n\n- \ud83d\udfe0 **New: NIH clawbacks** \u2014 NIH says it will pursue grant clawbacks after AI screens flagged ~750 papers for fabricated data, though its rules require formal misconduct findings (only two issued in all of 2025), creating recovery and compliance exposure for funded labs [Nature/CASRAI](https://casrai.org/news/hhs-claw-back-nih-grants-ai-flagged-papers-two-findings-2026).\n- \ud83d\udfe0 **Ongoing: NSF SBE directorate** \u2014 A federal judge stayed NSF's closure of its ~$250M/year social science directorate and blocked a Dec 31 staff reassignment, temporarily preserving a key funding stream [Science](https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders).\n- \ud83d\udfe0 **New: Education grants restored** \u2014 A judge ordered restoration of $134M in unlawfully terminated community-schools grants, including Duke and UMB awards, signaling courts will reverse notice-and-comment violations [Washington Post/CASRAI](https://casrai.org/news/education-department-grant-continuation-ruling-sooknanan-2026).",
+  "extra": "\ud83d\udcf0 From the research press\n- **Ongoing:** Federal judge temporarily blocks NSF from closing its Social, Behavioral and Economic Scie \u2014 Science / Bloomberg Law, 2026-12-29\n  https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders\n- **New:** Court rules Education Department unlawfully terminated $134M in multi-year grants, includi \u2014 The Washington Post / Chronicle (via CASRAI), 2026-12-29\n  https://casrai.org/news/education-department-grant-continuation-ruling-sooknanan-2026\n- **New:** NIH vows to claw back grant money after AI audits flag ~750 papers for alleged data falsif \u2014 Nature (via CASRAI aggregation) / The Center Square, 2026-12-31\n  https://casrai.org/news/hhs-claw-back-nih-grants-ai-flagged-papers-two-findings-2026\n\n\ud83d\udcc8 Trend watch\nToday's court rulings against NSF's directorate closure and Education Department's unlawful grant terminations extend a sustained wave of judicial pushback on politically-driven cuts\u2014at least the 5th such court action in roughly two weeks (UC/Energy grants Dec 18-22, Duke Dec 29, NSF and Education Dept Dec 29).\n\n\ud83c\udfdb\ufe0f Government affairs\nFederal courts are constraining executive-branch grant actions, with one judge temporarily blocking NSF from closing its $250M Social, Behavioral and Economic Sciences directorate for failing to consult the National Science Board, and another ruling the Education Department unlawfully terminated $134M in multi-year grants\u2014including university-held awards\u2014using DEI-related priorities adopted without notice-and-comment. Separately, NIH Director Jay Bhattacharya signaled a policy push to claw back grants tied to AI-flagged papers, though NIH's own rule conditions clawbacks on a formal misconduct finding.",
+  "items": [],
+  "press": [
+   {
+    "title": "Federal judge temporarily blocks NSF from closing its Social, Behavioral and Economic Sciences directorate",
+    "url": "https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders",
+    "level": "HIGH",
+    "agency": "Science / Bloomberg Law"
+   },
+   {
+    "title": "Court rules Education Department unlawfully terminated $134M in multi-year grants, including university-held awards",
+    "url": "https://casrai.org/news/education-department-grant-continuation-ruling-sooknanan-2026",
+    "level": "HIGH",
+    "agency": "The Washington Post / Chronicle (via CASRAI)"
+   },
+   {
+    "title": "NIH vows to claw back grant money after AI audits flag ~750 papers for alleged data falsification",
+    "url": "https://casrai.org/news/hhs-claw-back-nih-grants-ai-flagged-papers-two-findings-2026",
+    "level": "HIGH",
+    "agency": "Nature (via CASRAI aggregation) / The Center Square"
+   }
+  ]
  }
 ]
